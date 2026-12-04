@@ -1,0 +1,3753 @@
+[
+  {
+    "step": "01-初始班次视图",
+    "request": {
+      "method": "GET",
+      "path": "/api/review/shift?trench=TREN-0007&date=2026-06-04&shift=night",
+      "body": null
+    },
+    "status": 200,
+    "response": {
+      "ok": true,
+      "shift_key": "TREN-0007|2026-06-04|night",
+      "trench": "TREN-0007",
+      "date": "2026-06-04",
+      "shift_code": "night",
+      "shift_name": "夜班",
+      "session_exists": true,
+      "opened_by": "FIEL-0702",
+      "opened_by_name": "编写员 FIEL-0702",
+      "opened_at": "2026-06-04T20:00:00",
+      "current_round": 1,
+      "round_notes": [
+        {
+          "round": 1,
+          "at": "2026-06-04T20:00:00",
+          "recorder_id": "FIEL-0702",
+          "recorder": "编写员 FIEL-0702",
+          "note": "夜班导出建立，班内分首段、后半段下载",
+          "changes": []
+        }
+      ],
+      "state": "download_incomplete",
+      "state_label": "下载未完成：仍有段次未成功下载",
+      "has_work_records": true,
+      "download_completed": false,
+      "round_state": "current",
+      "stale_segments": [],
+      "missing_segments": [
+        "S2"
+      ],
+      "failed_segments": [],
+      "plan": [
+        {
+          "code": "S1",
+          "name": "首段"
+        },
+        {
+          "code": "S2",
+          "name": "后半段"
+        }
+      ],
+      "segments": [
+        {
+          "segment_code": "S1",
+          "segment_name": "首段",
+          "work_records": 2,
+          "state": "downloaded",
+          "latest_batch_no": "DL-20260604-TREN0007-NIGHT-S1-R1-001",
+          "latest_status": "succeeded",
+          "latest_error": null,
+          "latest_round": 1,
+          "latest_succeeded_batch_no": "DL-20260604-TREN0007-NIGHT-S1-R1-001",
+          "downloaded_counts": {
+            "陶片": 2,
+            "红烧土面": 1
+          },
+          "downloaded_piece_total": 2,
+          "attempts": 1
+        },
+        {
+          "segment_code": "S2",
+          "segment_name": "后半段",
+          "work_records": 2,
+          "state": "not_downloaded",
+          "latest_batch_no": null,
+          "latest_status": null,
+          "latest_error": null,
+          "latest_round": null,
+          "latest_succeeded_batch_no": null,
+          "downloaded_counts": null,
+          "downloaded_piece_total": null,
+          "attempts": 0
+        }
+      ],
+      "roster": [
+        {
+          "journal_id": 19,
+          "trench": "TREN-0007",
+          "date": "2026-06-04",
+          "shift": "夜班",
+          "segment_code": "S1",
+          "segment_name": "首段",
+          "work": "夜班首段清理TREN-0007第5层开口下堆积，按层采集陶片并记录出土位置",
+          "finding_text": "出土陶片2件",
+          "findings": [
+            {
+              "name": "陶片",
+              "count": 2,
+              "unit": "件"
+            }
+          ],
+          "counts": {
+            "陶片": 2
+          },
+          "unit_counts": [
+            {
+              "name": "陶片",
+              "count": 2,
+              "unit": "件"
+            }
+          ],
+          "recorder": "记录员",
+          "staff": "记录员、编写员FIEL-0702、技工2名",
+          "note": "6月4日夜班首段；陶片件数为补正前初记",
+          "entry_revision": 1,
+          "log_round": 1
+        },
+        {
+          "journal_id": 20,
+          "trench": "TREN-0007",
+          "date": "2026-06-04",
+          "shift": "夜班",
+          "segment_code": "S1",
+          "segment_name": "首段",
+          "work": "夜班首段完成探方东北部灰坑H711开口边界清理，测绘开口平面并拍照",
+          "finding_text": "揭露灰坑H711开口边界，红烧土面1处",
+          "findings": [
+            {
+              "name": "红烧土面",
+              "count": 1,
+              "unit": "处"
+            }
+          ],
+          "counts": {
+            "红烧土面": 1
+          },
+          "unit_counts": [
+            {
+              "name": "红烧土面",
+              "count": 1,
+              "unit": "处"
+            }
+          ],
+          "recorder": "记录员",
+          "staff": "记录员、编写员FIEL-0702、技工2名",
+          "note": "首段灰坑开口记录",
+          "entry_revision": 1,
+          "log_round": 1
+        },
+        {
+          "journal_id": 21,
+          "trench": "TREN-0007",
+          "date": "2026-06-04",
+          "shift": "夜班",
+          "segment_code": "S2",
+          "segment_name": "后半段",
+          "work": "夜班后半段发掘H711坑内填土，过筛采集动物骨骼与陶片，核对层位",
+          "finding_text": "H711填土出土兽骨1块",
+          "findings": [
+            {
+              "name": "兽骨",
+              "count": 1,
+              "unit": "块"
+            }
+          ],
+          "counts": {
+            "兽骨": 1
+          },
+          "unit_counts": [
+            {
+              "name": "兽骨",
+              "count": 1,
+              "unit": "块"
+            }
+          ],
+          "recorder": "记录员",
+          "staff": "记录员、技工3名",
+          "note": "后半段资料，编写员尚未下载该段",
+          "entry_revision": 1,
+          "log_round": 1
+        },
+        {
+          "journal_id": 22,
+          "trench": "TREN-0007",
+          "date": "2026-06-04",
+          "shift": "夜班",
+          "segment_code": "S2",
+          "segment_name": "后半段",
+          "work": "夜班后半段完成第5层局部剖面记录，回填临时防护并清点当班标本",
+          "finding_text": "无新增可计数遗物",
+          "findings": [],
+          "counts": {},
+          "unit_counts": [],
+          "recorder": "记录员",
+          "staff": "记录员、技工2名",
+          "note": "后半段收尾记录",
+          "entry_revision": 1,
+          "log_round": 1
+        }
+      ],
+      "live_counts": {
+        "陶片": 2,
+        "红烧土面": 1,
+        "兽骨": 1
+      },
+      "excluded_neighbors": [
+        {
+          "journal_id": 23,
+          "trench": "TREN-0006",
+          "segment": "首段",
+          "work": "邻探方TREN-0006同晚夜班发掘第3层，清理陶片堆积",
+          "finding_text": "出土陶片3件",
+          "counts": {
+            "陶片": 3
+          },
+          "recorder": "记录员（邻班）"
+        },
+        {
+          "journal_id": 24,
+          "trench": "TREN-0012",
+          "segment": "首段",
+          "work": "TREN-0012夜班首段清理第4层，采集打制石片",
+          "finding_text": "出土石片2件",
+          "counts": {
+            "石片": 2
+          },
+          "recorder": "记录员"
+        }
+      ],
+      "exclusion_rule": "清单仅保留 所属探方=TREN-0007 且 发掘日期=2026-06-04 且 班次=夜班 的记录；邻探方同晚记录 2 条已排除"
+    },
+    "ms": 7
+  },
+  {
+    "step": "02-记录员补正陶片2改1",
+    "request": {
+      "method": "POST",
+      "path": "/api/review/journal/19/correct",
+      "body": {
+        "recorder_id": "REC-NIGHT-04",
+        "recorder_name": "记录员",
+        "note": "复核更正：原记陶片2件中，1件为H711上部扰层混入的残片且与邻格重复计数，经拼对后实际为1件，据实更正为1件；本说明与第2轮日志绑定，供校核包回查。",
+        "finding_counts": [
+          {
+            "name": "陶片",
+            "count": 1,
+            "unit": "件"
+          }
+        ],
+        "finding_text": "出土陶片1件",
+        "occurred_at": "2026-06-04T21:05:00"
+      }
+    },
+    "status": 200,
+    "response": {
+      "ok": true,
+      "journal_id": 19,
+      "shift_key": "TREN-0007|2026-06-04|night",
+      "trench": "TREN-0007",
+      "date": "2026-06-04",
+      "shift_code": "night",
+      "round": 2,
+      "correction_note": "复核更正：原记陶片2件中，1件为H711上部扰层混入的残片且与邻格重复计数，经拼对后实际为1件，据实更正为1件；本说明与第2轮日志绑定，供校核包回查。",
+      "recorder": "记录员",
+      "corrected_at": "2026-06-04T21:05:00",
+      "changes": [
+        {
+          "field": "findings",
+          "from": [
+            {
+              "name": "陶片",
+              "count": 2,
+              "unit": "件"
+            }
+          ],
+          "to": [
+            {
+              "name": "陶片",
+              "count": 1,
+              "unit": "件"
+            }
+          ]
+        },
+        {
+          "field": "重要发现",
+          "from": "出土陶片2件",
+          "to": "出土陶片1件"
+        }
+      ],
+      "current_counts": {
+        "陶片": 1
+      },
+      "revision_history": [
+        {
+          "round": 1,
+          "at": "2026-06-04T20:12:00",
+          "recorder_id": "REC-NIGHT-04",
+          "recorder": "记录员",
+          "note": "夜班首段初记：陶片2件",
+          "data": {
+            "重要发现": "出土陶片2件",
+            "findings": [
+              {
+                "name": "陶片",
+                "count": 2,
+                "unit": "件"
+              }
+            ]
+          }
+        },
+        {
+          "round": 2,
+          "at": "2026-06-04T21:05:00",
+          "recorder_id": "REC-NIGHT-04",
+          "recorder": "记录员",
+          "note": "复核更正：原记陶片2件中，1件为H711上部扰层混入的残片且与邻格重复计数，经拼对后实际为1件，据实更正为1件；本说明与第2轮日志绑定，供校核包回查。",
+          "changes": [
+            {
+              "field": "findings",
+              "from": [
+                {
+                  "name": "陶片",
+                  "count": 2,
+                  "unit": "件"
+                }
+              ],
+              "to": [
+                {
+                  "name": "陶片",
+                  "count": 1,
+                  "unit": "件"
+                }
+              ]
+            },
+            {
+              "field": "重要发现",
+              "from": "出土陶片2件",
+              "to": "出土陶片1件"
+            }
+          ],
+          "data": {
+            "重要发现": "出土陶片1件",
+            "findings": [
+              {
+                "name": "陶片",
+                "count": 1,
+                "unit": "件"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "ms": 6
+  },
+  {
+    "step": "02b-通用日志接口核对补正",
+    "request": {
+      "method": "GET",
+      "path": "/api/daily_journal/19",
+      "body": null
+    },
+    "status": 200,
+    "response": {
+      "scenario_key": "FIEL-0702-TREN-0007-20260604-NIGHT",
+      "发掘日期": "2026-06-04",
+      "所属探方": "TREN-0007",
+      "工作内容": "夜班首段清理TREN-0007第5层开口下堆积，按层采集陶片并记录出土位置",
+      "重要发现": "出土陶片1件",
+      "环境条件": "夜间，多云，21°C，头灯照明",
+      "记录人": "记录员",
+      "记录人_id": "REC-NIGHT-04",
+      "到场人员": "记录员、编写员FIEL-0702、技工2名",
+      "备注说明": "6月4日夜班首段；陶片件数为补正前初记",
+      "班次": "夜班",
+      "班次代码": "night",
+      "段次": "首段",
+      "段次代码": "S1",
+      "findings": [
+        {
+          "name": "陶片",
+          "count": 1,
+          "unit": "件"
+        }
+      ],
+      "revision": 2,
+      "revision_history": [
+        {
+          "round": 1,
+          "at": "2026-06-04T20:12:00",
+          "recorder_id": "REC-NIGHT-04",
+          "recorder": "记录员",
+          "note": "夜班首段初记：陶片2件",
+          "data": {
+            "重要发现": "出土陶片2件",
+            "findings": [
+              {
+                "name": "陶片",
+                "count": 2,
+                "unit": "件"
+              }
+            ]
+          }
+        },
+        {
+          "round": 2,
+          "at": "2026-06-04T21:05:00",
+          "recorder_id": "REC-NIGHT-04",
+          "recorder": "记录员",
+          "note": "复核更正：原记陶片2件中，1件为H711上部扰层混入的残片且与邻格重复计数，经拼对后实际为1件，据实更正为1件；本说明与第2轮日志绑定，供校核包回查。",
+          "changes": [
+            {
+              "field": "findings",
+              "from": [
+                {
+                  "name": "陶片",
+                  "count": 2,
+                  "unit": "件"
+                }
+              ],
+              "to": [
+                {
+                  "name": "陶片",
+                  "count": 1,
+                  "unit": "件"
+                }
+              ]
+            },
+            {
+              "field": "重要发现",
+              "from": "出土陶片2件",
+              "to": "出土陶片1件"
+            }
+          ],
+          "data": {
+            "重要发现": "出土陶片1件",
+            "findings": [
+              {
+                "name": "陶片",
+                "count": 1,
+                "unit": "件"
+              }
+            ]
+          }
+        }
+      ],
+      "status": "已填写",
+      "pending": true,
+      "abnormal": false,
+      "id": 19
+    },
+    "ms": 3
+  },
+  {
+    "step": "03-首段旧快照建包P1",
+    "request": {
+      "method": "POST",
+      "path": "/api/review/packages",
+      "body": {
+        "trench": "TREN-0007",
+        "date": "2026-06-04",
+        "shift": "night",
+        "batch_nos": [
+          "DL-20260604-TREN0007-NIGHT-S1-R1-001"
+        ],
+        "created_by": "FIEL-0702",
+        "created_by_name": "编写员 FIEL-0702",
+        "occurred_at": "2026-06-04T21:12:00"
+      }
+    },
+    "status": 200,
+    "response": {
+      "package_no": "VP-20260604-TREN0007-NIGHT-R1-001",
+      "shift_key": "TREN-0007|2026-06-04|night",
+      "trench": "TREN-0007",
+      "date": "2026-06-04",
+      "shift_code": "night",
+      "shift_name": "夜班",
+      "log_round": 1,
+      "segments": [
+        "S1"
+      ],
+      "batch_nos": [
+        "DL-20260604-TREN0007-NIGHT-S1-R1-001"
+      ],
+      "counts": {
+        "陶片": 2,
+        "红烧土面": 1
+      },
+      "unit_counts": [
+        {
+          "name": "陶片",
+          "count": 2,
+          "unit": "件"
+        },
+        {
+          "name": "红烧土面",
+          "count": 1,
+          "unit": "处"
+        }
+      ],
+      "piece_total": 2,
+      "manifest_hash": "91228efecd5b44b101922211cc4737dcf0658f01e57bcab969f88e06f11460d0",
+      "completeness": "partial",
+      "missing_segments": [
+        "S2"
+      ],
+      "round_notes": [
+        {
+          "round": 1,
+          "at": "2026-06-04T20:00:00",
+          "recorder_id": "FIEL-0702",
+          "recorder": "编写员 FIEL-0702",
+          "note": "夜班导出建立，班内分首段、后半段下载",
+          "changes": []
+        }
+      ],
+      "created_by": "FIEL-0702",
+      "created_by_name": "编写员 FIEL-0702",
+      "created_at": "2026-06-04T21:12:00",
+      "review_status": "待校核",
+      "reviewed_by": "",
+      "reviewed_by_name": "",
+      "reviewed_at": "",
+      "review_note": "",
+      "manifest": [
+        {
+          "journal_id": 19,
+          "trench": "TREN-0007",
+          "date": "2026-06-04",
+          "shift": "夜班",
+          "segment_code": "S1",
+          "segment_name": "首段",
+          "work": "夜班首段清理TREN-0007第5层开口下堆积，按层采集陶片并记录出土位置",
+          "finding_text": "出土陶片2件",
+          "findings": [
+            {
+              "name": "陶片",
+              "count": 2,
+              "unit": "件"
+            }
+          ],
+          "counts": {
+            "陶片": 2
+          },
+          "unit_counts": [
+            {
+              "name": "陶片",
+              "count": 2,
+              "unit": "件"
+            }
+          ],
+          "recorder": "记录员",
+          "staff": "记录员、编写员FIEL-0702、技工2名",
+          "note": "6月4日夜班首段；陶片件数为补正前初记",
+          "entry_revision": 1,
+          "log_round": 1
+        },
+        {
+          "journal_id": 20,
+          "trench": "TREN-0007",
+          "date": "2026-06-04",
+          "shift": "夜班",
+          "segment_code": "S1",
+          "segment_name": "首段",
+          "work": "夜班首段完成探方东北部灰坑H711开口边界清理，测绘开口平面并拍照",
+          "finding_text": "揭露灰坑H711开口边界，红烧土面1处",
+          "findings": [
+            {
+              "name": "红烧土面",
+              "count": 1,
+              "unit": "处"
+            }
+          ],
+          "counts": {
+            "红烧土面": 1
+          },
+          "unit_counts": [
+            {
+              "name": "红烧土面",
+              "count": 1,
+              "unit": "处"
+            }
+          ],
+          "recorder": "记录员",
+          "staff": "记录员、编写员FIEL-0702、技工2名",
+          "note": "首段灰坑开口记录",
+          "entry_revision": 1,
+          "log_round": 1
+        }
+      ],
+      "batches": [
+        {
+          "batch_no": "DL-20260604-TREN0007-NIGHT-S1-R1-001",
+          "shift_key": "TREN-0007|2026-06-04|night",
+          "trench": "TREN-0007",
+          "date": "2026-06-04",
+          "shift_code": "night",
+          "segment_code": "S1",
+          "segment_name": "首段",
+          "log_round": 1,
+          "seq": 1,
+          "status": "succeeded",
+          "operator_id": "FIEL-0702",
+          "operator_name": "编写员 FIEL-0702",
+          "error": "",
+          "manifest": [
+            {
+              "journal_id": 19,
+              "trench": "TREN-0007",
+              "date": "2026-06-04",
+              "shift": "夜班",
+              "segment_code": "S1",
+              "segment_name": "首段",
+              "work": "夜班首段清理TREN-0007第5层开口下堆积，按层采集陶片并记录出土位置",
+              "finding_text": "出土陶片2件",
+              "findings": [
+                {
+                  "name": "陶片",
+                  "count": 2,
+                  "unit": "件"
+                }
+              ],
+              "counts": {
+                "陶片": 2
+              },
+              "unit_counts": [
+                {
+                  "name": "陶片",
+                  "count": 2,
+                  "unit": "件"
+                }
+              ],
+              "recorder": "记录员",
+              "staff": "记录员、编写员FIEL-0702、技工2名",
+              "note": "6月4日夜班首段；陶片件数为补正前初记",
+              "entry_revision": 1,
+              "log_round": 1
+            },
+            {
+              "journal_id": 20,
+              "trench": "TREN-0007",
+              "date": "2026-06-04",
+              "shift": "夜班",
+              "segment_code": "S1",
+              "segment_name": "首段",
+              "work": "夜班首段完成探方东北部灰坑H711开口边界清理，测绘开口平面并拍照",
+              "finding_text": "揭露灰坑H711开口边界，红烧土面1处",
+              "findings": [
+                {
+                  "name": "红烧土面",
+                  "count": 1,
+                  "unit": "处"
+                }
+              ],
+              "counts": {
+                "红烧土面": 1
+              },
+              "unit_counts": [
+                {
+                  "name": "红烧土面",
+                  "count": 1,
+                  "unit": "处"
+                }
+              ],
+              "recorder": "记录员",
+              "staff": "记录员、编写员FIEL-0702、技工2名",
+              "note": "首段灰坑开口记录",
+              "entry_revision": 1,
+              "log_round": 1
+            }
+          ],
+          "counts": {
+            "陶片": 2,
+            "红烧土面": 1
+          },
+          "unit_counts": [
+            {
+              "name": "陶片",
+              "count": 2,
+              "unit": "件"
+            },
+            {
+              "name": "红烧土面",
+              "count": 1,
+              "unit": "处"
+            }
+          ],
+          "piece_total": 2,
+          "manifest_hash": "77edf1179fc2271abac421c47ebf911590478169f374d0aef0fe94182055e463",
+          "created_at": "2026-06-04T20:35:00"
+        }
+      ]
+    },
+    "ms": 4
+  },
+  {
+    "step": "04-校核P1通过(旧包归档)",
+    "request": {
+      "method": "POST",
+      "path": "/api/review/packages/VP-20260604-TREN0007-NIGHT-R1-001/review",
+      "body": {
+        "result": "校核通过",
+        "reviewer_id": "REV-SHEN",
+        "reviewer_name": "校核员沈知",
+        "note": "首段R1下载快照与原记录核对一致：陶片2件、红烧土面1处，哈希无误；该包为补正前班次首段原件，予以校核归档；后半段及补正后轮次另行处理。",
+        "occurred_at": "2026-06-04T21:18:00"
+      }
+    },
+    "status": 200,
+    "response": {
+      "ok": true,
+      "package": {
+        "package_no": "VP-20260604-TREN0007-NIGHT-R1-001",
+        "shift_key": "TREN-0007|2026-06-04|night",
+        "trench": "TREN-0007",
+        "date": "2026-06-04",
+        "shift_code": "night",
+        "shift_name": "夜班",
+        "log_round": 1,
+        "segments": [
+          "S1"
+        ],
+        "batch_nos": [
+          "DL-20260604-TREN0007-NIGHT-S1-R1-001"
+        ],
+        "counts": {
+          "陶片": 2,
+          "红烧土面": 1
+        },
+        "unit_counts": [
+          {
+            "name": "陶片",
+            "count": 2,
+            "unit": "件"
+          },
+          {
+            "name": "红烧土面",
+            "count": 1,
+            "unit": "处"
+          }
+        ],
+        "piece_total": 2,
+        "manifest_hash": "91228efecd5b44b101922211cc4737dcf0658f01e57bcab969f88e06f11460d0",
+        "completeness": "partial",
+        "missing_segments": [
+          "S2"
+        ],
+        "round_notes": [
+          {
+            "round": 1,
+            "at": "2026-06-04T20:00:00",
+            "recorder_id": "FIEL-0702",
+            "recorder": "编写员 FIEL-0702",
+            "note": "夜班导出建立，班内分首段、后半段下载",
+            "changes": []
+          }
+        ],
+        "created_by": "FIEL-0702",
+        "created_by_name": "编写员 FIEL-0702",
+        "created_at": "2026-06-04T21:12:00",
+        "review_status": "校核通过",
+        "reviewed_by": "REV-SHEN",
+        "reviewed_by_name": "校核员沈知",
+        "reviewed_at": "2026-06-04T21:18:00",
+        "review_note": "首段R1下载快照与原记录核对一致：陶片2件、红烧土面1处，哈希无误；该包为补正前班次首段原件，予以校核归档；后半段及补正后轮次另行处理。",
+        "manifest": [
+          {
+            "journal_id": 19,
+            "trench": "TREN-0007",
+            "date": "2026-06-04",
+            "shift": "夜班",
+            "segment_code": "S1",
+            "segment_name": "首段",
+            "work": "夜班首段清理TREN-0007第5层开口下堆积，按层采集陶片并记录出土位置",
+            "finding_text": "出土陶片2件",
+            "findings": [
+              {
+                "name": "陶片",
+                "count": 2,
+                "unit": "件"
+              }
+            ],
+            "counts": {
+              "陶片": 2
+            },
+            "unit_counts": [
+              {
+                "name": "陶片",
+                "count": 2,
+                "unit": "件"
+              }
+            ],
+            "recorder": "记录员",
+            "staff": "记录员、编写员FIEL-0702、技工2名",
+            "note": "6月4日夜班首段；陶片件数为补正前初记",
+            "entry_revision": 1,
+            "log_round": 1
+          },
+          {
+            "journal_id": 20,
+            "trench": "TREN-0007",
+            "date": "2026-06-04",
+            "shift": "夜班",
+            "segment_code": "S1",
+            "segment_name": "首段",
+            "work": "夜班首段完成探方东北部灰坑H711开口边界清理，测绘开口平面并拍照",
+            "finding_text": "揭露灰坑H711开口边界，红烧土面1处",
+            "findings": [
+              {
+                "name": "红烧土面",
+                "count": 1,
+                "unit": "处"
+              }
+            ],
+            "counts": {
+              "红烧土面": 1
+            },
+            "unit_counts": [
+              {
+                "name": "红烧土面",
+                "count": 1,
+                "unit": "处"
+              }
+            ],
+            "recorder": "记录员",
+            "staff": "记录员、编写员FIEL-0702、技工2名",
+            "note": "首段灰坑开口记录",
+            "entry_revision": 1,
+            "log_round": 1
+          }
+        ],
+        "batches": [
+          {
+            "batch_no": "DL-20260604-TREN0007-NIGHT-S1-R1-001",
+            "shift_key": "TREN-0007|2026-06-04|night",
+            "trench": "TREN-0007",
+            "date": "2026-06-04",
+            "shift_code": "night",
+            "segment_code": "S1",
+            "segment_name": "首段",
+            "log_round": 1,
+            "seq": 1,
+            "status": "succeeded",
+            "operator_id": "FIEL-0702",
+            "operator_name": "编写员 FIEL-0702",
+            "error": "",
+            "manifest": [
+              {
+                "journal_id": 19,
+                "trench": "TREN-0007",
+                "date": "2026-06-04",
+                "shift": "夜班",
+                "segment_code": "S1",
+                "segment_name": "首段",
+                "work": "夜班首段清理TREN-0007第5层开口下堆积，按层采集陶片并记录出土位置",
+                "finding_text": "出土陶片2件",
+                "findings": [
+                  {
+                    "name": "陶片",
+                    "count": 2,
+                    "unit": "件"
+                  }
+                ],
+                "counts": {
+                  "陶片": 2
+                },
+                "unit_counts": [
+                  {
+                    "name": "陶片",
+                    "count": 2,
+                    "unit": "件"
+                  }
+                ],
+                "recorder": "记录员",
+                "staff": "记录员、编写员FIEL-0702、技工2名",
+                "note": "6月4日夜班首段；陶片件数为补正前初记",
+                "entry_revision": 1,
+                "log_round": 1
+              },
+              {
+                "journal_id": 20,
+                "trench": "TREN-0007",
+                "date": "2026-06-04",
+                "shift": "夜班",
+                "segment_code": "S1",
+                "segment_name": "首段",
+                "work": "夜班首段完成探方东北部灰坑H711开口边界清理，测绘开口平面并拍照",
+                "finding_text": "揭露灰坑H711开口边界，红烧土面1处",
+                "findings": [
+                  {
+                    "name": "红烧土面",
+                    "count": 1,
+                    "unit": "处"
+                  }
+                ],
+                "counts": {
+                  "红烧土面": 1
+                },
+                "unit_counts": [
+                  {
+                    "name": "红烧土面",
+                    "count": 1,
+                    "unit": "处"
+                  }
+                ],
+                "recorder": "记录员",
+                "staff": "记录员、编写员FIEL-0702、技工2名",
+                "note": "首段灰坑开口记录",
+                "entry_revision": 1,
+                "log_round": 1
+              }
+            ],
+            "counts": {
+              "陶片": 2,
+              "红烧土面": 1
+            },
+            "unit_counts": [
+              {
+                "name": "陶片",
+                "count": 2,
+                "unit": "件"
+              },
+              {
+                "name": "红烧土面",
+                "count": 1,
+                "unit": "处"
+              }
+            ],
+            "piece_total": 2,
+            "manifest_hash": "77edf1179fc2271abac421c47ebf911590478169f374d0aef0fe94182055e463",
+            "created_at": "2026-06-04T20:35:00"
+          }
+        ]
+      },
+      "message": "校核包 VP-20260604-TREN0007-NIGHT-R1-001 已记录结论：校核通过"
+    },
+    "ms": 3
+  },
+  {
+    "step": "05-P1首次送校核(应hold)",
+    "request": {
+      "method": "POST",
+      "path": "/api/review/report-submissions",
+      "body": {
+        "package_no": "VP-20260604-TREN0007-NIGHT-R1-001",
+        "report_id": 19,
+        "trench": "TREN-0007",
+        "date": "2026-06-04",
+        "shift": "night",
+        "submitter_id": "FIEL-0702",
+        "submitter_name": "编写员 FIEL-0702",
+        "occurred_at": "2026-06-04T21:22:00"
+      }
+    },
+    "status": 200,
+    "response": {
+      "ok": true,
+      "receipt": {
+        "receipt_no": "RC-20260604-TREN0007-NIGHT-001",
+        "decision": "hold",
+        "can_proceed": false,
+        "decision_label": "暂缓送审：需补齐轮次/段次后重新送校核",
+        "created_at": "2026-06-04T21:22:00",
+        "submitter_id": "FIEL-0702",
+        "submitter_name": "编写员 FIEL-0702",
+        "report": {
+          "report_id": 19,
+          "report_code": "FIEL-20260604",
+          "site_code": "SITE-0007",
+          "chapter": "TREN-0007 六月四日夜班发掘日志（校核包联动）",
+          "writer": "FIEL-0702",
+          "status_before": "编写中"
+        },
+        "shift": {
+          "shift_key": "TREN-0007|2026-06-04|night",
+          "trench": "TREN-0007",
+          "date": "2026-06-04",
+          "shift_code": "night",
+          "shift_name": "夜班",
+          "plan": [
+            {
+              "code": "S1",
+              "name": "首段"
+            },
+            {
+              "code": "S2",
+              "name": "后半段"
+            }
+          ],
+          "current_round": 2
+        },
+        "package": {
+          "package_no": "VP-20260604-TREN0007-NIGHT-R1-001",
+          "log_round": 1,
+          "completeness": "partial",
+          "segments": [
+            "S1"
+          ],
+          "batch_nos": [
+            "DL-20260604-TREN0007-NIGHT-S1-R1-001"
+          ],
+          "manifest_hash": "91228efecd5b44b101922211cc4737dcf0658f01e57bcab969f88e06f11460d0",
+          "review_status": "校核通过"
+        },
+        "adopted": {
+          "round": 1,
+          "counts": {
+            "陶片": 2,
+            "红烧土面": 1
+          },
+          "unit_counts": [
+            {
+              "name": "陶片",
+              "count": 2,
+              "unit": "件"
+            },
+            {
+              "name": "红烧土面",
+              "count": 1,
+              "unit": "处"
+            }
+          ],
+          "piece_total": 2,
+          "records": 2,
+          "round_notes": [
+            {
+              "round": 1,
+              "at": "2026-06-04T20:00:00",
+              "recorder_id": "FIEL-0702",
+              "recorder": "编写员 FIEL-0702",
+              "note": "夜班导出建立，班内分首段、后半段下载",
+              "changes": []
+            }
+          ]
+        },
+        "current_log": {
+          "current_round": 2,
+          "round_notes": [
+            {
+              "round": 1,
+              "at": "2026-06-04T20:00:00",
+              "recorder_id": "FIEL-0702",
+              "recorder": "编写员 FIEL-0702",
+              "note": "夜班导出建立，班内分首段、后半段下载",
+              "changes": []
+            },
+            {
+              "round": 2,
+              "at": "2026-06-04T21:05:00",
+              "recorder_id": "REC-NIGHT-04",
+              "recorder": "记录员",
+              "note": "复核更正：原记陶片2件中，1件为H711上部扰层混入的残片且与邻格重复计数，经拼对后实际为1件，据实更正为1件；本说明与第2轮日志绑定，供校核包回查。",
+              "changes": [
+                {
+                  "field": "findings",
+                  "from": [
+                    {
+                      "name": "陶片",
+                      "count": 2,
+                      "unit": "件"
+                    }
+                  ],
+                  "to": [
+                    {
+                      "name": "陶片",
+                      "count": 1,
+                      "unit": "件"
+                    }
+                  ]
+                },
+                {
+                  "field": "重要发现",
+                  "from": "出土陶片2件",
+                  "to": "出土陶片1件"
+                }
+              ]
+            }
+          ]
+        },
+        "blockers": [
+          {
+            "code": "SEGMENT_MISSING",
+            "segment": "S2",
+            "message": "校核包只含 S1，缺 S2（后半段）"
+          },
+          {
+            "code": "ROUND_STALE",
+            "package_round": 1,
+            "current_round": 2,
+            "correction_note": "复核更正：原记陶片2件中，1件为H711上部扰层混入的残片且与邻格重复计数，经拼对后实际为1件，据实更正为1件；本说明与第2轮日志绑定，供校核包回查。",
+            "message": "包内为第 1 轮日志，记录员已补正至第 2 轮：复核更正：原记陶片2件中，1件为H711上部扰层混入的残片且与邻格重复计数，经拼对后实际为1件，据实更正为1件；本说明与第2轮日志绑定，供校核包回查。"
+          }
+        ],
+        "missing_rounds": [
+          {
+            "segment": "S2",
+            "segment_name": "后半段",
+            "needed_round": 2,
+            "reason": "该段尚未成功下载（下载未完成）"
+          },
+          {
+            "segment": "ALL",
+            "from_round": 1,
+            "to_round": 2,
+            "reason": "日志发生补正，旧包轮次已过时",
+            "correction_note": "复核更正：原记陶片2件中，1件为H711上部扰层混入的残片且与邻格重复计数，经拼对后实际为1件，据实更正为1件；本说明与第2轮日志绑定，供校核包回查。"
+          }
+        ],
+        "next_actions": [
+          "按当前第 2 轮补下载 S2（后半段），再重建完整包",
+          "按第 2 轮重新下载包内各段（含已下载过的首段），用同一轮快照重建校核包后再送校核"
+        ]
+      },
+      "message": "暂缓送审：需补齐轮次/段次后重新送校核"
+    },
+    "ms": 5
+  },
+  {
+    "step": "05b-送审被拦下后报告状态",
+    "request": {
+      "method": "GET",
+      "path": "/api/field_report/19",
+      "body": null
+    },
+    "status": 200,
+    "response": {
+      "id": 19,
+      "报告编号": "FIEL-20260604",
+      "所属遗址": "SITE-0007",
+      "报告章节": "TREN-0007 六月四日夜班发掘日志（校核包联动）",
+      "编写人": "FIEL-0702",
+      "校核人": "校核员沈知",
+      "审定人": "",
+      "报告状态": "编写中",
+      "备注说明": "编写员FIEL-0702提交田野报告校核；关联TREN-0007 2026-06-04夜班校核日志包",
+      "status": "编写中",
+      "pending": true,
+      "abnormal": false,
+      "scenario_key": "FIEL-0702-TREN-0007-20260604-NIGHT",
+      "校核包号": "VP-20260604-TREN0007-NIGHT-R1-001",
+      "下载班次": "TREN-0007|2026-06-04|night",
+      "校核回执号": "RC-20260604-TREN0007-NIGHT-001",
+      "送审人": "编写员 FIEL-0702",
+      "送审时间": "2026-06-04T21:22:00",
+      "采用轮次": 1,
+      "采用件数": {
+        "陶片": 2,
+        "红烧土面": 1
+      },
+      "送审结论": "暂缓送审：需补齐轮次/段次后重新送校核"
+    },
+    "ms": 1
+  },
+  {
+    "step": "06a-TREN-0012下载传输失败",
+    "request": {
+      "method": "POST",
+      "path": "/api/review/downloads",
+      "body": {
+        "trench": "TREN-0012",
+        "date": "2026-06-04",
+        "shift": "night",
+        "segments": [
+          "S1"
+        ],
+        "operator_id": "FIEL-0702",
+        "occurred_at": "2026-06-04T21:28:00",
+        "simulate_failure": true,
+        "failure_error": "传输中断：下载连接被重置，分段资料未送达"
+      }
+    },
+    "status": 200,
+    "response": {
+      "ok": false,
+      "status": "failed",
+      "batch": {
+        "batch_no": "DL-20260604-TREN0012-NIGHT-S1-R1-001",
+        "shift_key": "TREN-0012|2026-06-04|night",
+        "trench": "TREN-0012",
+        "date": "2026-06-04",
+        "shift_code": "night",
+        "segment_code": "S1",
+        "segment_name": "首段",
+        "log_round": 1,
+        "seq": 1,
+        "status": "failed",
+        "operator_id": "FIEL-0702",
+        "operator_name": "编写员",
+        "error": "传输中断：下载连接被重置，分段资料未送达",
+        "manifest": [],
+        "counts": null,
+        "unit_counts": null,
+        "piece_total": null,
+        "manifest_hash": null,
+        "created_at": "2026-06-04T21:28:00"
+      },
+      "message": "分段 首段 下载失败已登记：传输中断：下载连接被重置，分段资料未送达"
+    },
+    "ms": 5
+  },
+  {
+    "step": "06b-TREN-0012班次视图(失败态)",
+    "request": {
+      "method": "GET",
+      "path": "/api/review/shift?trench=TREN-0012&date=2026-06-04&shift=night",
+      "body": null
+    },
+    "status": 200,
+    "response": {
+      "ok": true,
+      "shift_key": "TREN-0012|2026-06-04|night",
+      "trench": "TREN-0012",
+      "date": "2026-06-04",
+      "shift_code": "night",
+      "shift_name": "夜班",
+      "session_exists": true,
+      "opened_by": "FIEL-0702",
+      "opened_by_name": "编写员 FIEL-0702",
+      "opened_at": "2026-06-04T20:05:00",
+      "current_round": 1,
+      "round_notes": [
+        {
+          "round": 1,
+          "at": "2026-06-04T20:05:00",
+          "recorder_id": "FIEL-0702",
+          "recorder": "编写员 FIEL-0702",
+          "note": "夜班导出建立，班内分首段、后半段下载",
+          "changes": []
+        }
+      ],
+      "state": "transfer_failed",
+      "state_label": "传输失败：存在失败的下载尝试，件数未知，不得计为零",
+      "has_work_records": true,
+      "download_completed": false,
+      "round_state": "current",
+      "stale_segments": [],
+      "missing_segments": [
+        "S2"
+      ],
+      "failed_segments": [
+        "S1"
+      ],
+      "plan": [
+        {
+          "code": "S1",
+          "name": "首段"
+        },
+        {
+          "code": "S2",
+          "name": "后半段"
+        }
+      ],
+      "segments": [
+        {
+          "segment_code": "S1",
+          "segment_name": "首段",
+          "work_records": 1,
+          "state": "transfer_failed",
+          "latest_batch_no": "DL-20260604-TREN0012-NIGHT-S1-R1-001",
+          "latest_status": "failed",
+          "latest_error": "传输中断：下载连接被重置，分段资料未送达",
+          "latest_round": 1,
+          "latest_succeeded_batch_no": null,
+          "downloaded_counts": null,
+          "downloaded_piece_total": null,
+          "attempts": 1
+        },
+        {
+          "segment_code": "S2",
+          "segment_name": "后半段",
+          "work_records": 0,
+          "state": "not_downloaded",
+          "latest_batch_no": null,
+          "latest_status": null,
+          "latest_error": null,
+          "latest_round": null,
+          "latest_succeeded_batch_no": null,
+          "downloaded_counts": null,
+          "downloaded_piece_total": null,
+          "attempts": 0
+        }
+      ],
+      "roster": [
+        {
+          "journal_id": 24,
+          "trench": "TREN-0012",
+          "date": "2026-06-04",
+          "shift": "夜班",
+          "segment_code": "S1",
+          "segment_name": "首段",
+          "work": "TREN-0012夜班首段清理第4层，采集打制石片",
+          "finding_text": "出土石片2件",
+          "findings": [
+            {
+              "name": "石片",
+              "count": 2,
+              "unit": "件"
+            }
+          ],
+          "counts": {
+            "石片": 2
+          },
+          "unit_counts": [
+            {
+              "name": "石片",
+              "count": 2,
+              "unit": "件"
+            }
+          ],
+          "recorder": "记录员",
+          "staff": "记录员、技工1名",
+          "note": "传输失败语义对照班：有记录但下载未完成",
+          "entry_revision": 1,
+          "log_round": 1
+        }
+      ],
+      "live_counts": {
+        "石片": 2
+      },
+      "excluded_neighbors": [
+        {
+          "journal_id": 19,
+          "trench": "TREN-0007",
+          "segment": "首段",
+          "work": "夜班首段清理TREN-0007第5层开口下堆积，按层采集陶片并记录出土位置",
+          "finding_text": "出土陶片1件",
+          "counts": {
+            "陶片": 1
+          },
+          "recorder": "记录员"
+        },
+        {
+          "journal_id": 20,
+          "trench": "TREN-0007",
+          "segment": "首段",
+          "work": "夜班首段完成探方东北部灰坑H711开口边界清理，测绘开口平面并拍照",
+          "finding_text": "揭露灰坑H711开口边界，红烧土面1处",
+          "counts": {
+            "红烧土面": 1
+          },
+          "recorder": "记录员"
+        },
+        {
+          "journal_id": 21,
+          "trench": "TREN-0007",
+          "segment": "后半段",
+          "work": "夜班后半段发掘H711坑内填土，过筛采集动物骨骼与陶片，核对层位",
+          "finding_text": "H711填土出土兽骨1块",
+          "counts": {
+            "兽骨": 1
+          },
+          "recorder": "记录员"
+        },
+        {
+          "journal_id": 22,
+          "trench": "TREN-0007",
+          "segment": "后半段",
+          "work": "夜班后半段完成第5层局部剖面记录，回填临时防护并清点当班标本",
+          "finding_text": "无新增可计数遗物",
+          "counts": {},
+          "recorder": "记录员"
+        },
+        {
+          "journal_id": 23,
+          "trench": "TREN-0006",
+          "segment": "首段",
+          "work": "邻探方TREN-0006同晚夜班发掘第3层，清理陶片堆积",
+          "finding_text": "出土陶片3件",
+          "counts": {
+            "陶片": 3
+          },
+          "recorder": "记录员（邻班）"
+        }
+      ],
+      "exclusion_rule": "清单仅保留 所属探方=TREN-0012 且 发掘日期=2026-06-04 且 班次=夜班 的记录；邻探方同晚记录 5 条已排除"
+    },
+    "ms": 2
+  },
+  {
+    "step": "06c-对失败班强行建包应409",
+    "request": {
+      "method": "POST",
+      "path": "/api/review/packages",
+      "body": {
+        "trench": "TREN-0012",
+        "date": "2026-06-04",
+        "shift": "night",
+        "segments": [
+          "S1"
+        ],
+        "occurred_at": "2026-06-04T21:29:00"
+      }
+    },
+    "status": 409,
+    "response": {
+      "ok": false,
+      "error": "TRANSFER_FAILED",
+      "message": "段次 首段 最近一次传输失败：传输中断：下载连接被重置，分段资料未送达；请重试下载，失败记录不得按零记录打包",
+      "details": {
+        "segment": "S1",
+        "failed_batch": "DL-20260604-TREN0012-NIGHT-S1-R1-001",
+        "error": "传输中断：下载连接被重置，分段资料未送达"
+      }
+    },
+    "ms": 1
+  },
+  {
+    "step": "07a-本班S2首次下载传输失败",
+    "request": {
+      "method": "POST",
+      "path": "/api/review/downloads",
+      "body": {
+        "trench": "TREN-0007",
+        "date": "2026-06-04",
+        "shift": "night",
+        "segments": [
+          "S2"
+        ],
+        "operator_id": "FIEL-0702",
+        "occurred_at": "2026-06-04T21:35:00",
+        "simulate_failure": true
+      }
+    },
+    "status": 200,
+    "response": {
+      "ok": false,
+      "status": "failed",
+      "batch": {
+        "batch_no": "DL-20260604-TREN0007-NIGHT-S2-R2-001",
+        "shift_key": "TREN-0007|2026-06-04|night",
+        "trench": "TREN-0007",
+        "date": "2026-06-04",
+        "shift_code": "night",
+        "segment_code": "S2",
+        "segment_name": "后半段",
+        "log_round": 2,
+        "seq": 1,
+        "status": "failed",
+        "operator_id": "FIEL-0702",
+        "operator_name": "编写员",
+        "error": "传输中断：下载连接被重置，分段资料未送达",
+        "manifest": [],
+        "counts": null,
+        "unit_counts": null,
+        "piece_total": null,
+        "manifest_hash": null,
+        "created_at": "2026-06-04T21:35:00"
+      },
+      "message": "分段 后半段 下载失败已登记：传输中断：下载连接被重置，分段资料未送达"
+    },
+    "ms": 5
+  },
+  {
+    "step": "07b-失败后班次视图",
+    "request": {
+      "method": "GET",
+      "path": "/api/review/shift?trench=TREN-0007&date=2026-06-04&shift=night",
+      "body": null
+    },
+    "status": 200,
+    "response": {
+      "ok": true,
+      "shift_key": "TREN-0007|2026-06-04|night",
+      "trench": "TREN-0007",
+      "date": "2026-06-04",
+      "shift_code": "night",
+      "shift_name": "夜班",
+      "session_exists": true,
+      "opened_by": "FIEL-0702",
+      "opened_by_name": "编写员 FIEL-0702",
+      "opened_at": "2026-06-04T20:00:00",
+      "current_round": 2,
+      "round_notes": [
+        {
+          "round": 1,
+          "at": "2026-06-04T20:00:00",
+          "recorder_id": "FIEL-0702",
+          "recorder": "编写员 FIEL-0702",
+          "note": "夜班导出建立，班内分首段、后半段下载",
+          "changes": []
+        },
+        {
+          "round": 2,
+          "at": "2026-06-04T21:05:00",
+          "recorder_id": "REC-NIGHT-04",
+          "recorder": "记录员",
+          "note": "复核更正：原记陶片2件中，1件为H711上部扰层混入的残片且与邻格重复计数，经拼对后实际为1件，据实更正为1件；本说明与第2轮日志绑定，供校核包回查。",
+          "changes": [
+            {
+              "field": "findings",
+              "from": [
+                {
+                  "name": "陶片",
+                  "count": 2,
+                  "unit": "件"
+                }
+              ],
+              "to": [
+                {
+                  "name": "陶片",
+                  "count": 1,
+                  "unit": "件"
+                }
+              ]
+            },
+            {
+              "field": "重要发现",
+              "from": "出土陶片2件",
+              "to": "出土陶片1件"
+            }
+          ]
+        }
+      ],
+      "state": "transfer_failed",
+      "state_label": "传输失败：存在失败的下载尝试，件数未知，不得计为零",
+      "has_work_records": true,
+      "download_completed": false,
+      "round_state": "stale",
+      "stale_segments": [
+        "S1"
+      ],
+      "missing_segments": [],
+      "failed_segments": [
+        "S2"
+      ],
+      "plan": [
+        {
+          "code": "S1",
+          "name": "首段"
+        },
+        {
+          "code": "S2",
+          "name": "后半段"
+        }
+      ],
+      "segments": [
+        {
+          "segment_code": "S1",
+          "segment_name": "首段",
+          "work_records": 2,
+          "state": "downloaded",
+          "latest_batch_no": "DL-20260604-TREN0007-NIGHT-S1-R1-001",
+          "latest_status": "succeeded",
+          "latest_error": null,
+          "latest_round": 1,
+          "latest_succeeded_batch_no": "DL-20260604-TREN0007-NIGHT-S1-R1-001",
+          "downloaded_counts": {
+            "陶片": 2,
+            "红烧土面": 1
+          },
+          "downloaded_piece_total": 2,
+          "attempts": 1
+        },
+        {
+          "segment_code": "S2",
+          "segment_name": "后半段",
+          "work_records": 2,
+          "state": "transfer_failed",
+          "latest_batch_no": "DL-20260604-TREN0007-NIGHT-S2-R2-001",
+          "latest_status": "failed",
+          "latest_error": "传输中断：下载连接被重置，分段资料未送达",
+          "latest_round": 2,
+          "latest_succeeded_batch_no": null,
+          "downloaded_counts": null,
+          "downloaded_piece_total": null,
+          "attempts": 1
+        }
+      ],
+      "roster": [
+        {
+          "journal_id": 19,
+          "trench": "TREN-0007",
+          "date": "2026-06-04",
+          "shift": "夜班",
+          "segment_code": "S1",
+          "segment_name": "首段",
+          "work": "夜班首段清理TREN-0007第5层开口下堆积，按层采集陶片并记录出土位置",
+          "finding_text": "出土陶片1件",
+          "findings": [
+            {
+              "name": "陶片",
+              "count": 1,
+              "unit": "件"
+            }
+          ],
+          "counts": {
+            "陶片": 1
+          },
+          "unit_counts": [
+            {
+              "name": "陶片",
+              "count": 1,
+              "unit": "件"
+            }
+          ],
+          "recorder": "记录员",
+          "staff": "记录员、编写员FIEL-0702、技工2名",
+          "note": "6月4日夜班首段；陶片件数为补正前初记",
+          "entry_revision": 2,
+          "log_round": 2
+        },
+        {
+          "journal_id": 20,
+          "trench": "TREN-0007",
+          "date": "2026-06-04",
+          "shift": "夜班",
+          "segment_code": "S1",
+          "segment_name": "首段",
+          "work": "夜班首段完成探方东北部灰坑H711开口边界清理，测绘开口平面并拍照",
+          "finding_text": "揭露灰坑H711开口边界，红烧土面1处",
+          "findings": [
+            {
+              "name": "红烧土面",
+              "count": 1,
+              "unit": "处"
+            }
+          ],
+          "counts": {
+            "红烧土面": 1
+          },
+          "unit_counts": [
+            {
+              "name": "红烧土面",
+              "count": 1,
+              "unit": "处"
+            }
+          ],
+          "recorder": "记录员",
+          "staff": "记录员、编写员FIEL-0702、技工2名",
+          "note": "首段灰坑开口记录",
+          "entry_revision": 1,
+          "log_round": 1
+        },
+        {
+          "journal_id": 21,
+          "trench": "TREN-0007",
+          "date": "2026-06-04",
+          "shift": "夜班",
+          "segment_code": "S2",
+          "segment_name": "后半段",
+          "work": "夜班后半段发掘H711坑内填土，过筛采集动物骨骼与陶片，核对层位",
+          "finding_text": "H711填土出土兽骨1块",
+          "findings": [
+            {
+              "name": "兽骨",
+              "count": 1,
+              "unit": "块"
+            }
+          ],
+          "counts": {
+            "兽骨": 1
+          },
+          "unit_counts": [
+            {
+              "name": "兽骨",
+              "count": 1,
+              "unit": "块"
+            }
+          ],
+          "recorder": "记录员",
+          "staff": "记录员、技工3名",
+          "note": "后半段资料，编写员尚未下载该段",
+          "entry_revision": 1,
+          "log_round": 1
+        },
+        {
+          "journal_id": 22,
+          "trench": "TREN-0007",
+          "date": "2026-06-04",
+          "shift": "夜班",
+          "segment_code": "S2",
+          "segment_name": "后半段",
+          "work": "夜班后半段完成第5层局部剖面记录，回填临时防护并清点当班标本",
+          "finding_text": "无新增可计数遗物",
+          "findings": [],
+          "counts": {},
+          "unit_counts": [],
+          "recorder": "记录员",
+          "staff": "记录员、技工2名",
+          "note": "后半段收尾记录",
+          "entry_revision": 1,
+          "log_round": 1
+        }
+      ],
+      "live_counts": {
+        "陶片": 1,
+        "红烧土面": 1,
+        "兽骨": 1
+      },
+      "excluded_neighbors": [
+        {
+          "journal_id": 23,
+          "trench": "TREN-0006",
+          "segment": "首段",
+          "work": "邻探方TREN-0006同晚夜班发掘第3层，清理陶片堆积",
+          "finding_text": "出土陶片3件",
+          "counts": {
+            "陶片": 3
+          },
+          "recorder": "记录员（邻班）"
+        },
+        {
+          "journal_id": 24,
+          "trench": "TREN-0012",
+          "segment": "首段",
+          "work": "TREN-0012夜班首段清理第4层，采集打制石片",
+          "finding_text": "出土石片2件",
+          "counts": {
+            "石片": 2
+          },
+          "recorder": "记录员"
+        }
+      ],
+      "exclusion_rule": "清单仅保留 所属探方=TREN-0007 且 发掘日期=2026-06-04 且 班次=夜班 的记录；邻探方同晚记录 2 条已排除"
+    },
+    "ms": 2
+  },
+  {
+    "step": "08a-S2重试下载成功(R2)",
+    "request": {
+      "method": "POST",
+      "path": "/api/review/downloads",
+      "body": {
+        "trench": "TREN-0007",
+        "date": "2026-06-04",
+        "shift": "night",
+        "segments": [
+          "S2"
+        ],
+        "operator_id": "FIEL-0702",
+        "occurred_at": "2026-06-04T21:42:00"
+      }
+    },
+    "status": 200,
+    "response": {
+      "ok": true,
+      "status": "succeeded",
+      "batch": {
+        "batch_no": "DL-20260604-TREN0007-NIGHT-S2-R2-002",
+        "shift_key": "TREN-0007|2026-06-04|night",
+        "trench": "TREN-0007",
+        "date": "2026-06-04",
+        "shift_code": "night",
+        "segment_code": "S2",
+        "segment_name": "后半段",
+        "log_round": 2,
+        "seq": 2,
+        "status": "succeeded",
+        "operator_id": "FIEL-0702",
+        "operator_name": "编写员",
+        "error": "",
+        "manifest": [
+          {
+            "journal_id": 21,
+            "trench": "TREN-0007",
+            "date": "2026-06-04",
+            "shift": "夜班",
+            "segment_code": "S2",
+            "segment_name": "后半段",
+            "work": "夜班后半段发掘H711坑内填土，过筛采集动物骨骼与陶片，核对层位",
+            "finding_text": "H711填土出土兽骨1块",
+            "findings": [
+              {
+                "name": "兽骨",
+                "count": 1,
+                "unit": "块"
+              }
+            ],
+            "counts": {
+              "兽骨": 1
+            },
+            "unit_counts": [
+              {
+                "name": "兽骨",
+                "count": 1,
+                "unit": "块"
+              }
+            ],
+            "recorder": "记录员",
+            "staff": "记录员、技工3名",
+            "note": "后半段资料，编写员尚未下载该段",
+            "entry_revision": 1,
+            "log_round": 2
+          },
+          {
+            "journal_id": 22,
+            "trench": "TREN-0007",
+            "date": "2026-06-04",
+            "shift": "夜班",
+            "segment_code": "S2",
+            "segment_name": "后半段",
+            "work": "夜班后半段完成第5层局部剖面记录，回填临时防护并清点当班标本",
+            "finding_text": "无新增可计数遗物",
+            "findings": [],
+            "counts": {},
+            "unit_counts": [],
+            "recorder": "记录员",
+            "staff": "记录员、技工2名",
+            "note": "后半段收尾记录",
+            "entry_revision": 1,
+            "log_round": 2
+          }
+        ],
+        "counts": {
+          "兽骨": 1
+        },
+        "unit_counts": [
+          {
+            "name": "兽骨",
+            "count": 1,
+            "unit": "块"
+          }
+        ],
+        "piece_total": 0,
+        "manifest_hash": "6b4a5ce5bbc1bebe19f73f248ab5b4f806452c0b5b236d039c7f35770171dfed",
+        "created_at": "2026-06-04T21:42:00"
+      },
+      "message": "后半段（第2轮）下载完成并已冻结快照"
+    },
+    "ms": 7
+  },
+  {
+    "step": "08b-首段按R2重新下载(对齐同轮)",
+    "request": {
+      "method": "POST",
+      "path": "/api/review/downloads",
+      "body": {
+        "trench": "TREN-0007",
+        "date": "2026-06-04",
+        "shift": "night",
+        "segments": [
+          "S1"
+        ],
+        "operator_id": "FIEL-0702",
+        "occurred_at": "2026-06-04T21:48:00"
+      }
+    },
+    "status": 200,
+    "response": {
+      "ok": true,
+      "status": "succeeded",
+      "batch": {
+        "batch_no": "DL-20260604-TREN0007-NIGHT-S1-R2-001",
+        "shift_key": "TREN-0007|2026-06-04|night",
+        "trench": "TREN-0007",
+        "date": "2026-06-04",
+        "shift_code": "night",
+        "segment_code": "S1",
+        "segment_name": "首段",
+        "log_round": 2,
+        "seq": 1,
+        "status": "succeeded",
+        "operator_id": "FIEL-0702",
+        "operator_name": "编写员",
+        "error": "",
+        "manifest": [
+          {
+            "journal_id": 19,
+            "trench": "TREN-0007",
+            "date": "2026-06-04",
+            "shift": "夜班",
+            "segment_code": "S1",
+            "segment_name": "首段",
+            "work": "夜班首段清理TREN-0007第5层开口下堆积，按层采集陶片并记录出土位置",
+            "finding_text": "出土陶片1件",
+            "findings": [
+              {
+                "name": "陶片",
+                "count": 1,
+                "unit": "件"
+              }
+            ],
+            "counts": {
+              "陶片": 1
+            },
+            "unit_counts": [
+              {
+                "name": "陶片",
+                "count": 1,
+                "unit": "件"
+              }
+            ],
+            "recorder": "记录员",
+            "staff": "记录员、编写员FIEL-0702、技工2名",
+            "note": "6月4日夜班首段；陶片件数为补正前初记",
+            "entry_revision": 2,
+            "log_round": 2
+          },
+          {
+            "journal_id": 20,
+            "trench": "TREN-0007",
+            "date": "2026-06-04",
+            "shift": "夜班",
+            "segment_code": "S1",
+            "segment_name": "首段",
+            "work": "夜班首段完成探方东北部灰坑H711开口边界清理，测绘开口平面并拍照",
+            "finding_text": "揭露灰坑H711开口边界，红烧土面1处",
+            "findings": [
+              {
+                "name": "红烧土面",
+                "count": 1,
+                "unit": "处"
+              }
+            ],
+            "counts": {
+              "红烧土面": 1
+            },
+            "unit_counts": [
+              {
+                "name": "红烧土面",
+                "count": 1,
+                "unit": "处"
+              }
+            ],
+            "recorder": "记录员",
+            "staff": "记录员、编写员FIEL-0702、技工2名",
+            "note": "首段灰坑开口记录",
+            "entry_revision": 1,
+            "log_round": 2
+          }
+        ],
+        "counts": {
+          "陶片": 1,
+          "红烧土面": 1
+        },
+        "unit_counts": [
+          {
+            "name": "陶片",
+            "count": 1,
+            "unit": "件"
+          },
+          {
+            "name": "红烧土面",
+            "count": 1,
+            "unit": "处"
+          }
+        ],
+        "piece_total": 1,
+        "manifest_hash": "f351047fcda5a53ecd798266e4c78d11ce73496bc55c4b84656bd01ea19e994f",
+        "created_at": "2026-06-04T21:48:00"
+      },
+      "message": "首段（第2轮）下载完成并已冻结快照"
+    },
+    "ms": 5
+  },
+  {
+    "step": "08c-取完后班次视图",
+    "request": {
+      "method": "GET",
+      "path": "/api/review/shift?trench=TREN-0007&date=2026-06-04&shift=night",
+      "body": null
+    },
+    "status": 200,
+    "response": {
+      "ok": true,
+      "shift_key": "TREN-0007|2026-06-04|night",
+      "trench": "TREN-0007",
+      "date": "2026-06-04",
+      "shift_code": "night",
+      "shift_name": "夜班",
+      "session_exists": true,
+      "opened_by": "FIEL-0702",
+      "opened_by_name": "编写员 FIEL-0702",
+      "opened_at": "2026-06-04T20:00:00",
+      "current_round": 2,
+      "round_notes": [
+        {
+          "round": 1,
+          "at": "2026-06-04T20:00:00",
+          "recorder_id": "FIEL-0702",
+          "recorder": "编写员 FIEL-0702",
+          "note": "夜班导出建立，班内分首段、后半段下载",
+          "changes": []
+        },
+        {
+          "round": 2,
+          "at": "2026-06-04T21:05:00",
+          "recorder_id": "REC-NIGHT-04",
+          "recorder": "记录员",
+          "note": "复核更正：原记陶片2件中，1件为H711上部扰层混入的残片且与邻格重复计数，经拼对后实际为1件，据实更正为1件；本说明与第2轮日志绑定，供校核包回查。",
+          "changes": [
+            {
+              "field": "findings",
+              "from": [
+                {
+                  "name": "陶片",
+                  "count": 2,
+                  "unit": "件"
+                }
+              ],
+              "to": [
+                {
+                  "name": "陶片",
+                  "count": 1,
+                  "unit": "件"
+                }
+              ]
+            },
+            {
+              "field": "重要发现",
+              "from": "出土陶片2件",
+              "to": "出土陶片1件"
+            }
+          ]
+        }
+      ],
+      "state": "download_complete",
+      "state_label": "下载完成：计划段次均有成功快照",
+      "has_work_records": true,
+      "download_completed": true,
+      "round_state": "current",
+      "stale_segments": [],
+      "missing_segments": [],
+      "failed_segments": [],
+      "plan": [
+        {
+          "code": "S1",
+          "name": "首段"
+        },
+        {
+          "code": "S2",
+          "name": "后半段"
+        }
+      ],
+      "segments": [
+        {
+          "segment_code": "S1",
+          "segment_name": "首段",
+          "work_records": 2,
+          "state": "downloaded",
+          "latest_batch_no": "DL-20260604-TREN0007-NIGHT-S1-R2-001",
+          "latest_status": "succeeded",
+          "latest_error": null,
+          "latest_round": 2,
+          "latest_succeeded_batch_no": "DL-20260604-TREN0007-NIGHT-S1-R2-001",
+          "downloaded_counts": {
+            "陶片": 1,
+            "红烧土面": 1
+          },
+          "downloaded_piece_total": 1,
+          "attempts": 2
+        },
+        {
+          "segment_code": "S2",
+          "segment_name": "后半段",
+          "work_records": 2,
+          "state": "downloaded",
+          "latest_batch_no": "DL-20260604-TREN0007-NIGHT-S2-R2-002",
+          "latest_status": "succeeded",
+          "latest_error": null,
+          "latest_round": 2,
+          "latest_succeeded_batch_no": "DL-20260604-TREN0007-NIGHT-S2-R2-002",
+          "downloaded_counts": {
+            "兽骨": 1
+          },
+          "downloaded_piece_total": 0,
+          "attempts": 2
+        }
+      ],
+      "roster": [
+        {
+          "journal_id": 19,
+          "trench": "TREN-0007",
+          "date": "2026-06-04",
+          "shift": "夜班",
+          "segment_code": "S1",
+          "segment_name": "首段",
+          "work": "夜班首段清理TREN-0007第5层开口下堆积，按层采集陶片并记录出土位置",
+          "finding_text": "出土陶片1件",
+          "findings": [
+            {
+              "name": "陶片",
+              "count": 1,
+              "unit": "件"
+            }
+          ],
+          "counts": {
+            "陶片": 1
+          },
+          "unit_counts": [
+            {
+              "name": "陶片",
+              "count": 1,
+              "unit": "件"
+            }
+          ],
+          "recorder": "记录员",
+          "staff": "记录员、编写员FIEL-0702、技工2名",
+          "note": "6月4日夜班首段；陶片件数为补正前初记",
+          "entry_revision": 2,
+          "log_round": 2
+        },
+        {
+          "journal_id": 20,
+          "trench": "TREN-0007",
+          "date": "2026-06-04",
+          "shift": "夜班",
+          "segment_code": "S1",
+          "segment_name": "首段",
+          "work": "夜班首段完成探方东北部灰坑H711开口边界清理，测绘开口平面并拍照",
+          "finding_text": "揭露灰坑H711开口边界，红烧土面1处",
+          "findings": [
+            {
+              "name": "红烧土面",
+              "count": 1,
+              "unit": "处"
+            }
+          ],
+          "counts": {
+            "红烧土面": 1
+          },
+          "unit_counts": [
+            {
+              "name": "红烧土面",
+              "count": 1,
+              "unit": "处"
+            }
+          ],
+          "recorder": "记录员",
+          "staff": "记录员、编写员FIEL-0702、技工2名",
+          "note": "首段灰坑开口记录",
+          "entry_revision": 1,
+          "log_round": 1
+        },
+        {
+          "journal_id": 21,
+          "trench": "TREN-0007",
+          "date": "2026-06-04",
+          "shift": "夜班",
+          "segment_code": "S2",
+          "segment_name": "后半段",
+          "work": "夜班后半段发掘H711坑内填土，过筛采集动物骨骼与陶片，核对层位",
+          "finding_text": "H711填土出土兽骨1块",
+          "findings": [
+            {
+              "name": "兽骨",
+              "count": 1,
+              "unit": "块"
+            }
+          ],
+          "counts": {
+            "兽骨": 1
+          },
+          "unit_counts": [
+            {
+              "name": "兽骨",
+              "count": 1,
+              "unit": "块"
+            }
+          ],
+          "recorder": "记录员",
+          "staff": "记录员、技工3名",
+          "note": "后半段资料，编写员尚未下载该段",
+          "entry_revision": 1,
+          "log_round": 1
+        },
+        {
+          "journal_id": 22,
+          "trench": "TREN-0007",
+          "date": "2026-06-04",
+          "shift": "夜班",
+          "segment_code": "S2",
+          "segment_name": "后半段",
+          "work": "夜班后半段完成第5层局部剖面记录，回填临时防护并清点当班标本",
+          "finding_text": "无新增可计数遗物",
+          "findings": [],
+          "counts": {},
+          "unit_counts": [],
+          "recorder": "记录员",
+          "staff": "记录员、技工2名",
+          "note": "后半段收尾记录",
+          "entry_revision": 1,
+          "log_round": 1
+        }
+      ],
+      "live_counts": {
+        "陶片": 1,
+        "红烧土面": 1,
+        "兽骨": 1
+      },
+      "excluded_neighbors": [
+        {
+          "journal_id": 23,
+          "trench": "TREN-0006",
+          "segment": "首段",
+          "work": "邻探方TREN-0006同晚夜班发掘第3层，清理陶片堆积",
+          "finding_text": "出土陶片3件",
+          "counts": {
+            "陶片": 3
+          },
+          "recorder": "记录员（邻班）"
+        },
+        {
+          "journal_id": 24,
+          "trench": "TREN-0012",
+          "segment": "首段",
+          "work": "TREN-0012夜班首段清理第4层，采集打制石片",
+          "finding_text": "出土石片2件",
+          "counts": {
+            "石片": 2
+          },
+          "recorder": "记录员"
+        }
+      ],
+      "exclusion_rule": "清单仅保留 所属探方=TREN-0007 且 发掘日期=2026-06-04 且 班次=夜班 的记录；邻探方同晚记录 2 条已排除"
+    },
+    "ms": 2
+  },
+  {
+    "step": "09-跨轮混包P1(R1)+S2(R2)应409",
+    "request": {
+      "method": "POST",
+      "path": "/api/review/packages",
+      "body": {
+        "trench": "TREN-0007",
+        "date": "2026-06-04",
+        "shift": "night",
+        "batch_nos": [
+          "DL-20260604-TREN0007-NIGHT-S1-R1-001",
+          "DL-20260604-TREN0007-NIGHT-S2-R2-002"
+        ],
+        "occurred_at": "2026-06-04T21:50:00"
+      }
+    },
+    "status": 409,
+    "response": {
+      "ok": false,
+      "error": "ROUND_MISMATCH",
+      "message": "同一校核包必须对应同一轮日志：所选下载段分属不同补正轮次，请按同一轮重新下载后建包（跨轮内容请分别建包并保留旧包）",
+      "details": {
+        "rounds": [
+          1,
+          2
+        ],
+        "batches": [
+          {
+            "batch_no": "DL-20260604-TREN0007-NIGHT-S1-R1-001",
+            "segment": "S1",
+            "log_round": 1,
+            "counts": {
+              "陶片": 2,
+              "红烧土面": 1
+            }
+          },
+          {
+            "batch_no": "DL-20260604-TREN0007-NIGHT-S2-R2-002",
+            "segment": "S2",
+            "log_round": 2,
+            "counts": {
+              "兽骨": 1
+            }
+          }
+        ]
+      }
+    },
+    "ms": 1
+  },
+  {
+    "step": "10-同轮完整包P2",
+    "request": {
+      "method": "POST",
+      "path": "/api/review/packages",
+      "body": {
+        "trench": "TREN-0007",
+        "date": "2026-06-04",
+        "shift": "night",
+        "batch_nos": [
+          "DL-20260604-TREN0007-NIGHT-S1-R2-001",
+          "DL-20260604-TREN0007-NIGHT-S2-R2-002"
+        ],
+        "created_by": "FIEL-0702",
+        "created_by_name": "编写员 FIEL-0702",
+        "occurred_at": "2026-06-04T21:55:00"
+      }
+    },
+    "status": 200,
+    "response": {
+      "package_no": "VP-20260604-TREN0007-NIGHT-R2-001",
+      "shift_key": "TREN-0007|2026-06-04|night",
+      "trench": "TREN-0007",
+      "date": "2026-06-04",
+      "shift_code": "night",
+      "shift_name": "夜班",
+      "log_round": 2,
+      "segments": [
+        "S1",
+        "S2"
+      ],
+      "batch_nos": [
+        "DL-20260604-TREN0007-NIGHT-S1-R2-001",
+        "DL-20260604-TREN0007-NIGHT-S2-R2-002"
+      ],
+      "counts": {
+        "陶片": 1,
+        "红烧土面": 1,
+        "兽骨": 1
+      },
+      "unit_counts": [
+        {
+          "name": "陶片",
+          "count": 1,
+          "unit": "件"
+        },
+        {
+          "name": "红烧土面",
+          "count": 1,
+          "unit": "处"
+        },
+        {
+          "name": "兽骨",
+          "count": 1,
+          "unit": "块"
+        }
+      ],
+      "piece_total": 1,
+      "manifest_hash": "62a4d39bb26b4f78390a20359b3267e7bcc8372fcbb93338d5ea5bebdf79d4ea",
+      "completeness": "complete",
+      "missing_segments": [],
+      "round_notes": [
+        {
+          "round": 2,
+          "at": "2026-06-04T21:05:00",
+          "recorder_id": "REC-NIGHT-04",
+          "recorder": "记录员",
+          "note": "复核更正：原记陶片2件中，1件为H711上部扰层混入的残片且与邻格重复计数，经拼对后实际为1件，据实更正为1件；本说明与第2轮日志绑定，供校核包回查。",
+          "changes": [
+            {
+              "field": "findings",
+              "from": [
+                {
+                  "name": "陶片",
+                  "count": 2,
+                  "unit": "件"
+                }
+              ],
+              "to": [
+                {
+                  "name": "陶片",
+                  "count": 1,
+                  "unit": "件"
+                }
+              ]
+            },
+            {
+              "field": "重要发现",
+              "from": "出土陶片2件",
+              "to": "出土陶片1件"
+            }
+          ]
+        }
+      ],
+      "created_by": "FIEL-0702",
+      "created_by_name": "编写员 FIEL-0702",
+      "created_at": "2026-06-04T21:55:00",
+      "review_status": "待校核",
+      "reviewed_by": "",
+      "reviewed_by_name": "",
+      "reviewed_at": "",
+      "review_note": "",
+      "manifest": [
+        {
+          "journal_id": 19,
+          "trench": "TREN-0007",
+          "date": "2026-06-04",
+          "shift": "夜班",
+          "segment_code": "S1",
+          "segment_name": "首段",
+          "work": "夜班首段清理TREN-0007第5层开口下堆积，按层采集陶片并记录出土位置",
+          "finding_text": "出土陶片1件",
+          "findings": [
+            {
+              "name": "陶片",
+              "count": 1,
+              "unit": "件"
+            }
+          ],
+          "counts": {
+            "陶片": 1
+          },
+          "unit_counts": [
+            {
+              "name": "陶片",
+              "count": 1,
+              "unit": "件"
+            }
+          ],
+          "recorder": "记录员",
+          "staff": "记录员、编写员FIEL-0702、技工2名",
+          "note": "6月4日夜班首段；陶片件数为补正前初记",
+          "entry_revision": 2,
+          "log_round": 2
+        },
+        {
+          "journal_id": 20,
+          "trench": "TREN-0007",
+          "date": "2026-06-04",
+          "shift": "夜班",
+          "segment_code": "S1",
+          "segment_name": "首段",
+          "work": "夜班首段完成探方东北部灰坑H711开口边界清理，测绘开口平面并拍照",
+          "finding_text": "揭露灰坑H711开口边界，红烧土面1处",
+          "findings": [
+            {
+              "name": "红烧土面",
+              "count": 1,
+              "unit": "处"
+            }
+          ],
+          "counts": {
+            "红烧土面": 1
+          },
+          "unit_counts": [
+            {
+              "name": "红烧土面",
+              "count": 1,
+              "unit": "处"
+            }
+          ],
+          "recorder": "记录员",
+          "staff": "记录员、编写员FIEL-0702、技工2名",
+          "note": "首段灰坑开口记录",
+          "entry_revision": 1,
+          "log_round": 2
+        },
+        {
+          "journal_id": 21,
+          "trench": "TREN-0007",
+          "date": "2026-06-04",
+          "shift": "夜班",
+          "segment_code": "S2",
+          "segment_name": "后半段",
+          "work": "夜班后半段发掘H711坑内填土，过筛采集动物骨骼与陶片，核对层位",
+          "finding_text": "H711填土出土兽骨1块",
+          "findings": [
+            {
+              "name": "兽骨",
+              "count": 1,
+              "unit": "块"
+            }
+          ],
+          "counts": {
+            "兽骨": 1
+          },
+          "unit_counts": [
+            {
+              "name": "兽骨",
+              "count": 1,
+              "unit": "块"
+            }
+          ],
+          "recorder": "记录员",
+          "staff": "记录员、技工3名",
+          "note": "后半段资料，编写员尚未下载该段",
+          "entry_revision": 1,
+          "log_round": 2
+        },
+        {
+          "journal_id": 22,
+          "trench": "TREN-0007",
+          "date": "2026-06-04",
+          "shift": "夜班",
+          "segment_code": "S2",
+          "segment_name": "后半段",
+          "work": "夜班后半段完成第5层局部剖面记录，回填临时防护并清点当班标本",
+          "finding_text": "无新增可计数遗物",
+          "findings": [],
+          "counts": {},
+          "unit_counts": [],
+          "recorder": "记录员",
+          "staff": "记录员、技工2名",
+          "note": "后半段收尾记录",
+          "entry_revision": 1,
+          "log_round": 2
+        }
+      ],
+      "batches": [
+        {
+          "batch_no": "DL-20260604-TREN0007-NIGHT-S1-R2-001",
+          "shift_key": "TREN-0007|2026-06-04|night",
+          "trench": "TREN-0007",
+          "date": "2026-06-04",
+          "shift_code": "night",
+          "segment_code": "S1",
+          "segment_name": "首段",
+          "log_round": 2,
+          "seq": 1,
+          "status": "succeeded",
+          "operator_id": "FIEL-0702",
+          "operator_name": "编写员",
+          "error": "",
+          "manifest": [
+            {
+              "journal_id": 19,
+              "trench": "TREN-0007",
+              "date": "2026-06-04",
+              "shift": "夜班",
+              "segment_code": "S1",
+              "segment_name": "首段",
+              "work": "夜班首段清理TREN-0007第5层开口下堆积，按层采集陶片并记录出土位置",
+              "finding_text": "出土陶片1件",
+              "findings": [
+                {
+                  "name": "陶片",
+                  "count": 1,
+                  "unit": "件"
+                }
+              ],
+              "counts": {
+                "陶片": 1
+              },
+              "unit_counts": [
+                {
+                  "name": "陶片",
+                  "count": 1,
+                  "unit": "件"
+                }
+              ],
+              "recorder": "记录员",
+              "staff": "记录员、编写员FIEL-0702、技工2名",
+              "note": "6月4日夜班首段；陶片件数为补正前初记",
+              "entry_revision": 2,
+              "log_round": 2
+            },
+            {
+              "journal_id": 20,
+              "trench": "TREN-0007",
+              "date": "2026-06-04",
+              "shift": "夜班",
+              "segment_code": "S1",
+              "segment_name": "首段",
+              "work": "夜班首段完成探方东北部灰坑H711开口边界清理，测绘开口平面并拍照",
+              "finding_text": "揭露灰坑H711开口边界，红烧土面1处",
+              "findings": [
+                {
+                  "name": "红烧土面",
+                  "count": 1,
+                  "unit": "处"
+                }
+              ],
+              "counts": {
+                "红烧土面": 1
+              },
+              "unit_counts": [
+                {
+                  "name": "红烧土面",
+                  "count": 1,
+                  "unit": "处"
+                }
+              ],
+              "recorder": "记录员",
+              "staff": "记录员、编写员FIEL-0702、技工2名",
+              "note": "首段灰坑开口记录",
+              "entry_revision": 1,
+              "log_round": 2
+            }
+          ],
+          "counts": {
+            "陶片": 1,
+            "红烧土面": 1
+          },
+          "unit_counts": [
+            {
+              "name": "陶片",
+              "count": 1,
+              "unit": "件"
+            },
+            {
+              "name": "红烧土面",
+              "count": 1,
+              "unit": "处"
+            }
+          ],
+          "piece_total": 1,
+          "manifest_hash": "f351047fcda5a53ecd798266e4c78d11ce73496bc55c4b84656bd01ea19e994f",
+          "created_at": "2026-06-04T21:48:00"
+        },
+        {
+          "batch_no": "DL-20260604-TREN0007-NIGHT-S2-R2-002",
+          "shift_key": "TREN-0007|2026-06-04|night",
+          "trench": "TREN-0007",
+          "date": "2026-06-04",
+          "shift_code": "night",
+          "segment_code": "S2",
+          "segment_name": "后半段",
+          "log_round": 2,
+          "seq": 2,
+          "status": "succeeded",
+          "operator_id": "FIEL-0702",
+          "operator_name": "编写员",
+          "error": "",
+          "manifest": [
+            {
+              "journal_id": 21,
+              "trench": "TREN-0007",
+              "date": "2026-06-04",
+              "shift": "夜班",
+              "segment_code": "S2",
+              "segment_name": "后半段",
+              "work": "夜班后半段发掘H711坑内填土，过筛采集动物骨骼与陶片，核对层位",
+              "finding_text": "H711填土出土兽骨1块",
+              "findings": [
+                {
+                  "name": "兽骨",
+                  "count": 1,
+                  "unit": "块"
+                }
+              ],
+              "counts": {
+                "兽骨": 1
+              },
+              "unit_counts": [
+                {
+                  "name": "兽骨",
+                  "count": 1,
+                  "unit": "块"
+                }
+              ],
+              "recorder": "记录员",
+              "staff": "记录员、技工3名",
+              "note": "后半段资料，编写员尚未下载该段",
+              "entry_revision": 1,
+              "log_round": 2
+            },
+            {
+              "journal_id": 22,
+              "trench": "TREN-0007",
+              "date": "2026-06-04",
+              "shift": "夜班",
+              "segment_code": "S2",
+              "segment_name": "后半段",
+              "work": "夜班后半段完成第5层局部剖面记录，回填临时防护并清点当班标本",
+              "finding_text": "无新增可计数遗物",
+              "findings": [],
+              "counts": {},
+              "unit_counts": [],
+              "recorder": "记录员",
+              "staff": "记录员、技工2名",
+              "note": "后半段收尾记录",
+              "entry_revision": 1,
+              "log_round": 2
+            }
+          ],
+          "counts": {
+            "兽骨": 1
+          },
+          "unit_counts": [
+            {
+              "name": "兽骨",
+              "count": 1,
+              "unit": "块"
+            }
+          ],
+          "piece_total": 0,
+          "manifest_hash": "6b4a5ce5bbc1bebe19f73f248ab5b4f806452c0b5b236d039c7f35770171dfed",
+          "created_at": "2026-06-04T21:42:00"
+        }
+      ]
+    },
+    "ms": 4
+  },
+  {
+    "step": "11-P2正式送校核(应受理)",
+    "request": {
+      "method": "POST",
+      "path": "/api/review/report-submissions",
+      "body": {
+        "package_no": "VP-20260604-TREN0007-NIGHT-R2-001",
+        "report_id": 19,
+        "trench": "TREN-0007",
+        "date": "2026-06-04",
+        "shift": "night",
+        "submitter_id": "FIEL-0702",
+        "submitter_name": "编写员 FIEL-0702",
+        "occurred_at": "2026-06-04T22:00:00"
+      }
+    },
+    "status": 200,
+    "response": {
+      "ok": true,
+      "receipt": {
+        "receipt_no": "RC-20260604-TREN0007-NIGHT-002",
+        "decision": "accepted",
+        "can_proceed": true,
+        "decision_label": "受理，可继续田野报告校核",
+        "created_at": "2026-06-04T22:00:00",
+        "submitter_id": "FIEL-0702",
+        "submitter_name": "编写员 FIEL-0702",
+        "report": {
+          "report_id": 19,
+          "report_code": "FIEL-20260604",
+          "site_code": "SITE-0007",
+          "chapter": "TREN-0007 六月四日夜班发掘日志（校核包联动）",
+          "writer": "FIEL-0702",
+          "status_before": "编写中"
+        },
+        "shift": {
+          "shift_key": "TREN-0007|2026-06-04|night",
+          "trench": "TREN-0007",
+          "date": "2026-06-04",
+          "shift_code": "night",
+          "shift_name": "夜班",
+          "plan": [
+            {
+              "code": "S1",
+              "name": "首段"
+            },
+            {
+              "code": "S2",
+              "name": "后半段"
+            }
+          ],
+          "current_round": 2
+        },
+        "package": {
+          "package_no": "VP-20260604-TREN0007-NIGHT-R2-001",
+          "log_round": 2,
+          "completeness": "complete",
+          "segments": [
+            "S1",
+            "S2"
+          ],
+          "batch_nos": [
+            "DL-20260604-TREN0007-NIGHT-S1-R2-001",
+            "DL-20260604-TREN0007-NIGHT-S2-R2-002"
+          ],
+          "manifest_hash": "62a4d39bb26b4f78390a20359b3267e7bcc8372fcbb93338d5ea5bebdf79d4ea",
+          "review_status": "待校核"
+        },
+        "adopted": {
+          "round": 2,
+          "counts": {
+            "陶片": 1,
+            "红烧土面": 1,
+            "兽骨": 1
+          },
+          "unit_counts": [
+            {
+              "name": "陶片",
+              "count": 1,
+              "unit": "件"
+            },
+            {
+              "name": "红烧土面",
+              "count": 1,
+              "unit": "处"
+            },
+            {
+              "name": "兽骨",
+              "count": 1,
+              "unit": "块"
+            }
+          ],
+          "piece_total": 1,
+          "records": 4,
+          "round_notes": [
+            {
+              "round": 2,
+              "at": "2026-06-04T21:05:00",
+              "recorder_id": "REC-NIGHT-04",
+              "recorder": "记录员",
+              "note": "复核更正：原记陶片2件中，1件为H711上部扰层混入的残片且与邻格重复计数，经拼对后实际为1件，据实更正为1件；本说明与第2轮日志绑定，供校核包回查。",
+              "changes": [
+                {
+                  "field": "findings",
+                  "from": [
+                    {
+                      "name": "陶片",
+                      "count": 2,
+                      "unit": "件"
+                    }
+                  ],
+                  "to": [
+                    {
+                      "name": "陶片",
+                      "count": 1,
+                      "unit": "件"
+                    }
+                  ]
+                },
+                {
+                  "field": "重要发现",
+                  "from": "出土陶片2件",
+                  "to": "出土陶片1件"
+                }
+              ]
+            }
+          ]
+        },
+        "current_log": {
+          "current_round": 2,
+          "round_notes": [
+            {
+              "round": 1,
+              "at": "2026-06-04T20:00:00",
+              "recorder_id": "FIEL-0702",
+              "recorder": "编写员 FIEL-0702",
+              "note": "夜班导出建立，班内分首段、后半段下载",
+              "changes": []
+            },
+            {
+              "round": 2,
+              "at": "2026-06-04T21:05:00",
+              "recorder_id": "REC-NIGHT-04",
+              "recorder": "记录员",
+              "note": "复核更正：原记陶片2件中，1件为H711上部扰层混入的残片且与邻格重复计数，经拼对后实际为1件，据实更正为1件；本说明与第2轮日志绑定，供校核包回查。",
+              "changes": [
+                {
+                  "field": "findings",
+                  "from": [
+                    {
+                      "name": "陶片",
+                      "count": 2,
+                      "unit": "件"
+                    }
+                  ],
+                  "to": [
+                    {
+                      "name": "陶片",
+                      "count": 1,
+                      "unit": "件"
+                    }
+                  ]
+                },
+                {
+                  "field": "重要发现",
+                  "from": "出土陶片2件",
+                  "to": "出土陶片1件"
+                }
+              ]
+            }
+          ]
+        },
+        "blockers": [],
+        "missing_rounds": [],
+        "next_actions": []
+      },
+      "message": "受理，可继续田野报告校核"
+    },
+    "ms": 5
+  },
+  {
+    "step": "11b-报告状态流转与关联",
+    "request": {
+      "method": "GET",
+      "path": "/api/field_report/19",
+      "body": null
+    },
+    "status": 200,
+    "response": {
+      "id": 19,
+      "报告编号": "FIEL-20260604",
+      "所属遗址": "SITE-0007",
+      "报告章节": "TREN-0007 六月四日夜班发掘日志（校核包联动）",
+      "编写人": "FIEL-0702",
+      "校核人": "校核员沈知",
+      "审定人": "",
+      "报告状态": "待校核",
+      "备注说明": "编写员FIEL-0702提交田野报告校核；关联TREN-0007 2026-06-04夜班校核日志包",
+      "status": "待校核",
+      "pending": true,
+      "abnormal": false,
+      "scenario_key": "FIEL-0702-TREN-0007-20260604-NIGHT",
+      "校核包号": "VP-20260604-TREN0007-NIGHT-R2-001",
+      "下载班次": "TREN-0007|2026-06-04|night",
+      "校核回执号": "RC-20260604-TREN0007-NIGHT-002",
+      "送审人": "编写员 FIEL-0702",
+      "送审时间": "2026-06-04T22:00:00",
+      "采用轮次": 2,
+      "采用件数": {
+        "陶片": 1,
+        "红烧土面": 1,
+        "兽骨": 1
+      },
+      "送审结论": "受理，可继续田野报告校核"
+    },
+    "ms": 1
+  },
+  {
+    "step": "12a-接收者重开RC-002回执",
+    "request": {
+      "method": "GET",
+      "path": "/api/review/receipts/RC-20260604-TREN0007-NIGHT-002",
+      "body": null
+    },
+    "status": 200,
+    "response": {
+      "receipt_no": "RC-20260604-TREN0007-NIGHT-002",
+      "decision": "accepted",
+      "can_proceed": true,
+      "decision_label": "受理，可继续田野报告校核",
+      "created_at": "2026-06-04T22:00:00",
+      "submitter_id": "FIEL-0702",
+      "submitter_name": "编写员 FIEL-0702",
+      "report": {
+        "report_id": 19,
+        "report_code": "FIEL-20260604",
+        "site_code": "SITE-0007",
+        "chapter": "TREN-0007 六月四日夜班发掘日志（校核包联动）",
+        "writer": "FIEL-0702",
+        "status_before": "编写中"
+      },
+      "shift": {
+        "shift_key": "TREN-0007|2026-06-04|night",
+        "trench": "TREN-0007",
+        "date": "2026-06-04",
+        "shift_code": "night",
+        "shift_name": "夜班",
+        "plan": [
+          {
+            "code": "S1",
+            "name": "首段"
+          },
+          {
+            "code": "S2",
+            "name": "后半段"
+          }
+        ],
+        "current_round": 2
+      },
+      "package": {
+        "package_no": "VP-20260604-TREN0007-NIGHT-R2-001",
+        "log_round": 2,
+        "completeness": "complete",
+        "segments": [
+          "S1",
+          "S2"
+        ],
+        "batch_nos": [
+          "DL-20260604-TREN0007-NIGHT-S1-R2-001",
+          "DL-20260604-TREN0007-NIGHT-S2-R2-002"
+        ],
+        "manifest_hash": "62a4d39bb26b4f78390a20359b3267e7bcc8372fcbb93338d5ea5bebdf79d4ea",
+        "review_status": "待校核"
+      },
+      "adopted": {
+        "round": 2,
+        "counts": {
+          "陶片": 1,
+          "红烧土面": 1,
+          "兽骨": 1
+        },
+        "unit_counts": [
+          {
+            "name": "陶片",
+            "count": 1,
+            "unit": "件"
+          },
+          {
+            "name": "红烧土面",
+            "count": 1,
+            "unit": "处"
+          },
+          {
+            "name": "兽骨",
+            "count": 1,
+            "unit": "块"
+          }
+        ],
+        "piece_total": 1,
+        "records": 4,
+        "round_notes": [
+          {
+            "round": 2,
+            "at": "2026-06-04T21:05:00",
+            "recorder_id": "REC-NIGHT-04",
+            "recorder": "记录员",
+            "note": "复核更正：原记陶片2件中，1件为H711上部扰层混入的残片且与邻格重复计数，经拼对后实际为1件，据实更正为1件；本说明与第2轮日志绑定，供校核包回查。",
+            "changes": [
+              {
+                "field": "findings",
+                "from": [
+                  {
+                    "name": "陶片",
+                    "count": 2,
+                    "unit": "件"
+                  }
+                ],
+                "to": [
+                  {
+                    "name": "陶片",
+                    "count": 1,
+                    "unit": "件"
+                  }
+                ]
+              },
+              {
+                "field": "重要发现",
+                "from": "出土陶片2件",
+                "to": "出土陶片1件"
+              }
+            ]
+          }
+        ]
+      },
+      "current_log": {
+        "current_round": 2,
+        "round_notes": [
+          {
+            "round": 1,
+            "at": "2026-06-04T20:00:00",
+            "recorder_id": "FIEL-0702",
+            "recorder": "编写员 FIEL-0702",
+            "note": "夜班导出建立，班内分首段、后半段下载",
+            "changes": []
+          },
+          {
+            "round": 2,
+            "at": "2026-06-04T21:05:00",
+            "recorder_id": "REC-NIGHT-04",
+            "recorder": "记录员",
+            "note": "复核更正：原记陶片2件中，1件为H711上部扰层混入的残片且与邻格重复计数，经拼对后实际为1件，据实更正为1件；本说明与第2轮日志绑定，供校核包回查。",
+            "changes": [
+              {
+                "field": "findings",
+                "from": [
+                  {
+                    "name": "陶片",
+                    "count": 2,
+                    "unit": "件"
+                  }
+                ],
+                "to": [
+                  {
+                    "name": "陶片",
+                    "count": 1,
+                    "unit": "件"
+                  }
+                ]
+              },
+              {
+                "field": "重要发现",
+                "from": "出土陶片2件",
+                "to": "出土陶片1件"
+              }
+            ]
+          }
+        ]
+      },
+      "blockers": [],
+      "missing_rounds": [],
+      "next_actions": [],
+      "_stored": true
+    },
+    "ms": 1
+  },
+  {
+    "step": "12b-重开RC-001旧回执(冻结陶片2)",
+    "request": {
+      "method": "GET",
+      "path": "/api/review/receipts/RC-20260604-TREN0007-NIGHT-001",
+      "body": null
+    },
+    "status": 200,
+    "response": {
+      "receipt_no": "RC-20260604-TREN0007-NIGHT-001",
+      "decision": "hold",
+      "can_proceed": false,
+      "decision_label": "暂缓送审：需补齐轮次/段次后重新送校核",
+      "created_at": "2026-06-04T21:22:00",
+      "submitter_id": "FIEL-0702",
+      "submitter_name": "编写员 FIEL-0702",
+      "report": {
+        "report_id": 19,
+        "report_code": "FIEL-20260604",
+        "site_code": "SITE-0007",
+        "chapter": "TREN-0007 六月四日夜班发掘日志（校核包联动）",
+        "writer": "FIEL-0702",
+        "status_before": "编写中"
+      },
+      "shift": {
+        "shift_key": "TREN-0007|2026-06-04|night",
+        "trench": "TREN-0007",
+        "date": "2026-06-04",
+        "shift_code": "night",
+        "shift_name": "夜班",
+        "plan": [
+          {
+            "code": "S1",
+            "name": "首段"
+          },
+          {
+            "code": "S2",
+            "name": "后半段"
+          }
+        ],
+        "current_round": 2
+      },
+      "package": {
+        "package_no": "VP-20260604-TREN0007-NIGHT-R1-001",
+        "log_round": 1,
+        "completeness": "partial",
+        "segments": [
+          "S1"
+        ],
+        "batch_nos": [
+          "DL-20260604-TREN0007-NIGHT-S1-R1-001"
+        ],
+        "manifest_hash": "91228efecd5b44b101922211cc4737dcf0658f01e57bcab969f88e06f11460d0",
+        "review_status": "校核通过"
+      },
+      "adopted": {
+        "round": 1,
+        "counts": {
+          "陶片": 2,
+          "红烧土面": 1
+        },
+        "unit_counts": [
+          {
+            "name": "陶片",
+            "count": 2,
+            "unit": "件"
+          },
+          {
+            "name": "红烧土面",
+            "count": 1,
+            "unit": "处"
+          }
+        ],
+        "piece_total": 2,
+        "records": 2,
+        "round_notes": [
+          {
+            "round": 1,
+            "at": "2026-06-04T20:00:00",
+            "recorder_id": "FIEL-0702",
+            "recorder": "编写员 FIEL-0702",
+            "note": "夜班导出建立，班内分首段、后半段下载",
+            "changes": []
+          }
+        ]
+      },
+      "current_log": {
+        "current_round": 2,
+        "round_notes": [
+          {
+            "round": 1,
+            "at": "2026-06-04T20:00:00",
+            "recorder_id": "FIEL-0702",
+            "recorder": "编写员 FIEL-0702",
+            "note": "夜班导出建立，班内分首段、后半段下载",
+            "changes": []
+          },
+          {
+            "round": 2,
+            "at": "2026-06-04T21:05:00",
+            "recorder_id": "REC-NIGHT-04",
+            "recorder": "记录员",
+            "note": "复核更正：原记陶片2件中，1件为H711上部扰层混入的残片且与邻格重复计数，经拼对后实际为1件，据实更正为1件；本说明与第2轮日志绑定，供校核包回查。",
+            "changes": [
+              {
+                "field": "findings",
+                "from": [
+                  {
+                    "name": "陶片",
+                    "count": 2,
+                    "unit": "件"
+                  }
+                ],
+                "to": [
+                  {
+                    "name": "陶片",
+                    "count": 1,
+                    "unit": "件"
+                  }
+                ]
+              },
+              {
+                "field": "重要发现",
+                "from": "出土陶片2件",
+                "to": "出土陶片1件"
+              }
+            ]
+          }
+        ]
+      },
+      "blockers": [
+        {
+          "code": "SEGMENT_MISSING",
+          "segment": "S2",
+          "message": "校核包只含 S1，缺 S2（后半段）"
+        },
+        {
+          "code": "ROUND_STALE",
+          "package_round": 1,
+          "current_round": 2,
+          "correction_note": "复核更正：原记陶片2件中，1件为H711上部扰层混入的残片且与邻格重复计数，经拼对后实际为1件，据实更正为1件；本说明与第2轮日志绑定，供校核包回查。",
+          "message": "包内为第 1 轮日志，记录员已补正至第 2 轮：复核更正：原记陶片2件中，1件为H711上部扰层混入的残片且与邻格重复计数，经拼对后实际为1件，据实更正为1件；本说明与第2轮日志绑定，供校核包回查。"
+        }
+      ],
+      "missing_rounds": [
+        {
+          "segment": "S2",
+          "segment_name": "后半段",
+          "needed_round": 2,
+          "reason": "该段尚未成功下载（下载未完成）"
+        },
+        {
+          "segment": "ALL",
+          "from_round": 1,
+          "to_round": 2,
+          "reason": "日志发生补正，旧包轮次已过时",
+          "correction_note": "复核更正：原记陶片2件中，1件为H711上部扰层混入的残片且与邻格重复计数，经拼对后实际为1件，据实更正为1件；本说明与第2轮日志绑定，供校核包回查。"
+        }
+      ],
+      "next_actions": [
+        "按当前第 2 轮补下载 S2（后半段），再重建完整包",
+        "按第 2 轮重新下载包内各段（含已下载过的首段），用同一轮快照重建校核包后再送校核"
+      ],
+      "_stored": true
+    },
+    "ms": 1
+  },
+  {
+    "step": "12c-按班次+原件数陶片2查旧包",
+    "request": {
+      "method": "GET",
+      "path": "/api/review/packages?trench=TREN-0007&date=2026-06-04&shift=night&finding=%E9%99%B6%E7%89%87&count=2",
+      "body": null
+    },
+    "status": 200,
+    "response": {
+      "ok": true,
+      "items": [
+        {
+          "package_no": "VP-20260604-TREN0007-NIGHT-R1-001",
+          "shift_key": "TREN-0007|2026-06-04|night",
+          "trench": "TREN-0007",
+          "date": "2026-06-04",
+          "shift_code": "night",
+          "shift_name": "夜班",
+          "log_round": 1,
+          "segments": [
+            "S1"
+          ],
+          "batch_nos": [
+            "DL-20260604-TREN0007-NIGHT-S1-R1-001"
+          ],
+          "counts": {
+            "陶片": 2,
+            "红烧土面": 1
+          },
+          "unit_counts": [
+            {
+              "name": "陶片",
+              "count": 2,
+              "unit": "件"
+            },
+            {
+              "name": "红烧土面",
+              "count": 1,
+              "unit": "处"
+            }
+          ],
+          "piece_total": 2,
+          "manifest_hash": "91228efecd5b44b101922211cc4737dcf0658f01e57bcab969f88e06f11460d0",
+          "completeness": "partial",
+          "missing_segments": [
+            "S2"
+          ],
+          "round_notes": [
+            {
+              "round": 1,
+              "at": "2026-06-04T20:00:00",
+              "recorder_id": "FIEL-0702",
+              "recorder": "编写员 FIEL-0702",
+              "note": "夜班导出建立，班内分首段、后半段下载",
+              "changes": []
+            }
+          ],
+          "created_by": "FIEL-0702",
+          "created_by_name": "编写员 FIEL-0702",
+          "created_at": "2026-06-04T21:12:00",
+          "review_status": "校核通过",
+          "reviewed_by": "REV-SHEN",
+          "reviewed_by_name": "校核员沈知",
+          "reviewed_at": "2026-06-04T21:18:00",
+          "review_note": "首段R1下载快照与原记录核对一致：陶片2件、红烧土面1处，哈希无误；该包为补正前班次首段原件，予以校核归档；后半段及补正后轮次另行处理。"
+        }
+      ],
+      "total": 1
+    },
+    "ms": 1
+  },
+  {
+    "step": "12d-该班次全部包",
+    "request": {
+      "method": "GET",
+      "path": "/api/review/packages?trench=TREN-0007&date=2026-06-04&shift=night",
+      "body": null
+    },
+    "status": 200,
+    "response": {
+      "ok": true,
+      "items": [
+        {
+          "package_no": "VP-20260604-TREN0007-NIGHT-R1-001",
+          "shift_key": "TREN-0007|2026-06-04|night",
+          "trench": "TREN-0007",
+          "date": "2026-06-04",
+          "shift_code": "night",
+          "shift_name": "夜班",
+          "log_round": 1,
+          "segments": [
+            "S1"
+          ],
+          "batch_nos": [
+            "DL-20260604-TREN0007-NIGHT-S1-R1-001"
+          ],
+          "counts": {
+            "陶片": 2,
+            "红烧土面": 1
+          },
+          "unit_counts": [
+            {
+              "name": "陶片",
+              "count": 2,
+              "unit": "件"
+            },
+            {
+              "name": "红烧土面",
+              "count": 1,
+              "unit": "处"
+            }
+          ],
+          "piece_total": 2,
+          "manifest_hash": "91228efecd5b44b101922211cc4737dcf0658f01e57bcab969f88e06f11460d0",
+          "completeness": "partial",
+          "missing_segments": [
+            "S2"
+          ],
+          "round_notes": [
+            {
+              "round": 1,
+              "at": "2026-06-04T20:00:00",
+              "recorder_id": "FIEL-0702",
+              "recorder": "编写员 FIEL-0702",
+              "note": "夜班导出建立，班内分首段、后半段下载",
+              "changes": []
+            }
+          ],
+          "created_by": "FIEL-0702",
+          "created_by_name": "编写员 FIEL-0702",
+          "created_at": "2026-06-04T21:12:00",
+          "review_status": "校核通过",
+          "reviewed_by": "REV-SHEN",
+          "reviewed_by_name": "校核员沈知",
+          "reviewed_at": "2026-06-04T21:18:00",
+          "review_note": "首段R1下载快照与原记录核对一致：陶片2件、红烧土面1处，哈希无误；该包为补正前班次首段原件，予以校核归档；后半段及补正后轮次另行处理。"
+        },
+        {
+          "package_no": "VP-20260604-TREN0007-NIGHT-R2-001",
+          "shift_key": "TREN-0007|2026-06-04|night",
+          "trench": "TREN-0007",
+          "date": "2026-06-04",
+          "shift_code": "night",
+          "shift_name": "夜班",
+          "log_round": 2,
+          "segments": [
+            "S1",
+            "S2"
+          ],
+          "batch_nos": [
+            "DL-20260604-TREN0007-NIGHT-S1-R2-001",
+            "DL-20260604-TREN0007-NIGHT-S2-R2-002"
+          ],
+          "counts": {
+            "陶片": 1,
+            "红烧土面": 1,
+            "兽骨": 1
+          },
+          "unit_counts": [
+            {
+              "name": "陶片",
+              "count": 1,
+              "unit": "件"
+            },
+            {
+              "name": "红烧土面",
+              "count": 1,
+              "unit": "处"
+            },
+            {
+              "name": "兽骨",
+              "count": 1,
+              "unit": "块"
+            }
+          ],
+          "piece_total": 1,
+          "manifest_hash": "62a4d39bb26b4f78390a20359b3267e7bcc8372fcbb93338d5ea5bebdf79d4ea",
+          "completeness": "complete",
+          "missing_segments": [],
+          "round_notes": [
+            {
+              "round": 2,
+              "at": "2026-06-04T21:05:00",
+              "recorder_id": "REC-NIGHT-04",
+              "recorder": "记录员",
+              "note": "复核更正：原记陶片2件中，1件为H711上部扰层混入的残片且与邻格重复计数，经拼对后实际为1件，据实更正为1件；本说明与第2轮日志绑定，供校核包回查。",
+              "changes": [
+                {
+                  "field": "findings",
+                  "from": [
+                    {
+                      "name": "陶片",
+                      "count": 2,
+                      "unit": "件"
+                    }
+                  ],
+                  "to": [
+                    {
+                      "name": "陶片",
+                      "count": 1,
+                      "unit": "件"
+                    }
+                  ]
+                },
+                {
+                  "field": "重要发现",
+                  "from": "出土陶片2件",
+                  "to": "出土陶片1件"
+                }
+              ]
+            }
+          ],
+          "created_by": "FIEL-0702",
+          "created_by_name": "编写员 FIEL-0702",
+          "created_at": "2026-06-04T21:55:00",
+          "review_status": "待校核",
+          "reviewed_by": "",
+          "reviewed_by_name": "",
+          "reviewed_at": "",
+          "review_note": ""
+        }
+      ],
+      "total": 2
+    },
+    "ms": 1
+  },
+  {
+    "step": "13-空班TREN-0011打开导出",
+    "request": {
+      "method": "POST",
+      "path": "/api/review/shifts/open",
+      "body": {
+        "trench": "TREN-0011",
+        "date": "2026-06-04",
+        "shift": "night",
+        "operator_id": "FIEL-0702",
+        "operator_name": "编写员 FIEL-0702",
+        "occurred_at": "2026-06-04T22:15:00"
+      }
+    },
+    "status": 200,
+    "response": {
+      "ok": true,
+      "shift_key": "TREN-0011|2026-06-04|night",
+      "trench": "TREN-0011",
+      "date": "2026-06-04",
+      "shift_code": "night",
+      "shift_name": "夜班",
+      "session_exists": true,
+      "opened_by": "FIEL-0702",
+      "opened_by_name": "编写员 FIEL-0702",
+      "opened_at": "2026-06-04T22:15:00",
+      "current_round": 1,
+      "round_notes": [
+        {
+          "round": 1,
+          "at": "2026-06-04T22:15:00",
+          "recorder_id": "FIEL-0702",
+          "recorder": "编写员 FIEL-0702",
+          "note": "夜班导出建立，班内分首段、后半段下载",
+          "changes": []
+        }
+      ],
+      "state": "empty",
+      "state_label": "空班：本班次没有任何工作记录",
+      "has_work_records": false,
+      "download_completed": false,
+      "round_state": "current",
+      "stale_segments": [],
+      "missing_segments": [
+        "S1",
+        "S2"
+      ],
+      "failed_segments": [],
+      "plan": [
+        {
+          "code": "S1",
+          "name": "首段"
+        },
+        {
+          "code": "S2",
+          "name": "后半段"
+        }
+      ],
+      "segments": [
+        {
+          "segment_code": "S1",
+          "segment_name": "首段",
+          "work_records": 0,
+          "state": "not_downloaded",
+          "latest_batch_no": null,
+          "latest_status": null,
+          "latest_error": null,
+          "latest_round": null,
+          "latest_succeeded_batch_no": null,
+          "downloaded_counts": null,
+          "downloaded_piece_total": null,
+          "attempts": 0
+        },
+        {
+          "segment_code": "S2",
+          "segment_name": "后半段",
+          "work_records": 0,
+          "state": "not_downloaded",
+          "latest_batch_no": null,
+          "latest_status": null,
+          "latest_error": null,
+          "latest_round": null,
+          "latest_succeeded_batch_no": null,
+          "downloaded_counts": null,
+          "downloaded_piece_total": null,
+          "attempts": 0
+        }
+      ],
+      "roster": [],
+      "live_counts": {},
+      "excluded_neighbors": [
+        {
+          "journal_id": 19,
+          "trench": "TREN-0007",
+          "segment": "首段",
+          "work": "夜班首段清理TREN-0007第5层开口下堆积，按层采集陶片并记录出土位置",
+          "finding_text": "出土陶片1件",
+          "counts": {
+            "陶片": 1
+          },
+          "recorder": "记录员"
+        },
+        {
+          "journal_id": 20,
+          "trench": "TREN-0007",
+          "segment": "首段",
+          "work": "夜班首段完成探方东北部灰坑H711开口边界清理，测绘开口平面并拍照",
+          "finding_text": "揭露灰坑H711开口边界，红烧土面1处",
+          "counts": {
+            "红烧土面": 1
+          },
+          "recorder": "记录员"
+        },
+        {
+          "journal_id": 21,
+          "trench": "TREN-0007",
+          "segment": "后半段",
+          "work": "夜班后半段发掘H711坑内填土，过筛采集动物骨骼与陶片，核对层位",
+          "finding_text": "H711填土出土兽骨1块",
+          "counts": {
+            "兽骨": 1
+          },
+          "recorder": "记录员"
+        },
+        {
+          "journal_id": 22,
+          "trench": "TREN-0007",
+          "segment": "后半段",
+          "work": "夜班后半段完成第5层局部剖面记录，回填临时防护并清点当班标本",
+          "finding_text": "无新增可计数遗物",
+          "counts": {},
+          "recorder": "记录员"
+        },
+        {
+          "journal_id": 23,
+          "trench": "TREN-0006",
+          "segment": "首段",
+          "work": "邻探方TREN-0006同晚夜班发掘第3层，清理陶片堆积",
+          "finding_text": "出土陶片3件",
+          "counts": {
+            "陶片": 3
+          },
+          "recorder": "记录员（邻班）"
+        },
+        {
+          "journal_id": 24,
+          "trench": "TREN-0012",
+          "segment": "首段",
+          "work": "TREN-0012夜班首段清理第4层，采集打制石片",
+          "finding_text": "出土石片2件",
+          "counts": {
+            "石片": 2
+          },
+          "recorder": "记录员"
+        }
+      ],
+      "exclusion_rule": "清单仅保留 所属探方=TREN-0011 且 发掘日期=2026-06-04 且 班次=夜班 的记录；邻探方同晚记录 6 条已排除"
+    },
+    "ms": 4
+  },
+  {
+    "step": "13b-空班视图复核",
+    "request": {
+      "method": "GET",
+      "path": "/api/review/shift?trench=TREN-0011&date=2026-06-04&shift=night",
+      "body": null
+    },
+    "status": 200,
+    "response": {
+      "ok": true,
+      "shift_key": "TREN-0011|2026-06-04|night",
+      "trench": "TREN-0011",
+      "date": "2026-06-04",
+      "shift_code": "night",
+      "shift_name": "夜班",
+      "session_exists": true,
+      "opened_by": "FIEL-0702",
+      "opened_by_name": "编写员 FIEL-0702",
+      "opened_at": "2026-06-04T22:15:00",
+      "current_round": 1,
+      "round_notes": [
+        {
+          "round": 1,
+          "at": "2026-06-04T22:15:00",
+          "recorder_id": "FIEL-0702",
+          "recorder": "编写员 FIEL-0702",
+          "note": "夜班导出建立，班内分首段、后半段下载",
+          "changes": []
+        }
+      ],
+      "state": "empty",
+      "state_label": "空班：本班次没有任何工作记录",
+      "has_work_records": false,
+      "download_completed": false,
+      "round_state": "current",
+      "stale_segments": [],
+      "missing_segments": [
+        "S1",
+        "S2"
+      ],
+      "failed_segments": [],
+      "plan": [
+        {
+          "code": "S1",
+          "name": "首段"
+        },
+        {
+          "code": "S2",
+          "name": "后半段"
+        }
+      ],
+      "segments": [
+        {
+          "segment_code": "S1",
+          "segment_name": "首段",
+          "work_records": 0,
+          "state": "not_downloaded",
+          "latest_batch_no": null,
+          "latest_status": null,
+          "latest_error": null,
+          "latest_round": null,
+          "latest_succeeded_batch_no": null,
+          "downloaded_counts": null,
+          "downloaded_piece_total": null,
+          "attempts": 0
+        },
+        {
+          "segment_code": "S2",
+          "segment_name": "后半段",
+          "work_records": 0,
+          "state": "not_downloaded",
+          "latest_batch_no": null,
+          "latest_status": null,
+          "latest_error": null,
+          "latest_round": null,
+          "latest_succeeded_batch_no": null,
+          "downloaded_counts": null,
+          "downloaded_piece_total": null,
+          "attempts": 0
+        }
+      ],
+      "roster": [],
+      "live_counts": {},
+      "excluded_neighbors": [
+        {
+          "journal_id": 19,
+          "trench": "TREN-0007",
+          "segment": "首段",
+          "work": "夜班首段清理TREN-0007第5层开口下堆积，按层采集陶片并记录出土位置",
+          "finding_text": "出土陶片1件",
+          "counts": {
+            "陶片": 1
+          },
+          "recorder": "记录员"
+        },
+        {
+          "journal_id": 20,
+          "trench": "TREN-0007",
+          "segment": "首段",
+          "work": "夜班首段完成探方东北部灰坑H711开口边界清理，测绘开口平面并拍照",
+          "finding_text": "揭露灰坑H711开口边界，红烧土面1处",
+          "counts": {
+            "红烧土面": 1
+          },
+          "recorder": "记录员"
+        },
+        {
+          "journal_id": 21,
+          "trench": "TREN-0007",
+          "segment": "后半段",
+          "work": "夜班后半段发掘H711坑内填土，过筛采集动物骨骼与陶片，核对层位",
+          "finding_text": "H711填土出土兽骨1块",
+          "counts": {
+            "兽骨": 1
+          },
+          "recorder": "记录员"
+        },
+        {
+          "journal_id": 22,
+          "trench": "TREN-0007",
+          "segment": "后半段",
+          "work": "夜班后半段完成第5层局部剖面记录，回填临时防护并清点当班标本",
+          "finding_text": "无新增可计数遗物",
+          "counts": {},
+          "recorder": "记录员"
+        },
+        {
+          "journal_id": 23,
+          "trench": "TREN-0006",
+          "segment": "首段",
+          "work": "邻探方TREN-0006同晚夜班发掘第3层，清理陶片堆积",
+          "finding_text": "出土陶片3件",
+          "counts": {
+            "陶片": 3
+          },
+          "recorder": "记录员（邻班）"
+        },
+        {
+          "journal_id": 24,
+          "trench": "TREN-0012",
+          "segment": "首段",
+          "work": "TREN-0012夜班首段清理第4层，采集打制石片",
+          "finding_text": "出土石片2件",
+          "counts": {
+            "石片": 2
+          },
+          "recorder": "记录员"
+        }
+      ],
+      "exclusion_rule": "清单仅保留 所属探方=TREN-0011 且 发掘日期=2026-06-04 且 班次=夜班 的记录；邻探方同晚记录 6 条已排除"
+    },
+    "ms": 2
+  }
+]

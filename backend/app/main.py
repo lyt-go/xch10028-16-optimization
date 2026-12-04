@@ -12,6 +12,7 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from app.config import settings
 from app.routers import ROUTERS
+from app.routers.review import router as review_router
 from app.services import service_for
 from app.store import store
 
@@ -215,6 +216,9 @@ def dating_summary() -> dict[str, Any]:
         raise HTTPException(status_code=500, detail="测年服务未注册")
     return svc.dating_summary()
 
+
+# 校核日志包接口（/api/review/... 为固定路径，必须先于通用 /api/{module} 注册）
+app.include_router(review_router)
 
 # 资源路由含 /api/{module}，必须放在固定路径之后注册，
 # 否则固定路径会被动态路径抢先匹配。

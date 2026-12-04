@@ -1,0 +1,81 @@
+[PASS] 初始状态=下载未完成(缺S2)
+[PASS] 首段R1已下载且陶片=2
+[PASS] 后半段未下载且件数为null(非0)
+[PASS] 邻探方同晚记录被排除(TREN-0006在列且不在roster)
+[PASS] 02-记录员补正陶片2改1 HTTP 200
+[PASS] 补正后轮次=R2
+[PASS] 补正后当前件数=1
+[PASS] daily_journal 记录已更新为1件文本
+[PASS] R1原件2件保留在修订历史
+[PASS] 03-首段旧快照建包P1 HTTP 200
+[PASS] P1包号=VP-...-R1-001
+[PASS] P1冻结采用陶片=2(补正前原件)
+[PASS] P1为部分包(缺S2)
+[PASS] P1仅含首段2条记录且全部TREN-0007
+[PASS] P1不含R2更正说明(轮次隔离)
+[PASS] 04-校核P1通过(旧包归档) HTTP 200
+[PASS] P1已校核
+[PASS] 05-P1首次送校核(应hold) HTTP 200
+[PASS] RC-001 包号
+[PASS] 首段旧包送审不能继续(can_proceed=False)
+[PASS] 回执指出轮次过时ROUND_STALE
+[PASS] 回执指出缺后半段SEGMENT_MISSING
+[PASS] 回执冻结实际采用件数=陶片2
+[PASS] 回执给出补轮动作(按R2重取+补S2)
+[PASS] 被拦下时报告仍为编写中(未误推进)
+[PASS] 报告档案已关联P1与班次/回执
+[PASS] 06a-TREN-0012下载传输失败 HTTP 200
+[PASS] 失败批次已登记status=failed
+[PASS] 失败对照班state=transfer_failed
+[PASS] 失败段件数为null而非0
+[PASS] 06c-对失败班强行建包应409 HTTP 409
+[PASS] 失败段建包被拒TRANSFER_FAILED
+[PASS] 07a-本班S2首次下载传输失败 HTTP 200
+[PASS] S2失败尝试批次号-001
+[PASS] 本班瞬时state=transfer_failed且S2失败
+[PASS] 08a-S2重试下载成功(R2) HTTP 200
+[PASS] S2成功重试批次-002且含兽骨1
+[PASS] 08b-首段按R2重新下载(对齐同轮) HTTP 200
+[PASS] S1 R2批次号且陶片已=1
+[PASS] 班次最终download_complete且轮次current
+[PASS] 最终live_counts陶片=1
+[PASS] 09-跨轮混包P1(R1)+S2(R2)应409 HTTP 409
+[PASS] 跨轮合并被ROUND_MISMATCH拒绝
+[PASS] 10-同轮完整包P2 HTTP 200
+[PASS] P2包号=VP-...-R2-001
+[PASS] P2完整complete
+[PASS] P2采用陶片=1(补正后实际件数)
+[PASS] P2含全部4条本班记录且无邻探方
+[PASS] P2所有快照同为R2
+[PASS] P2冻结R2更正说明(陶片2改1)
+[PASS] P2哈希存在且为64位sha256
+[PASS] 11-P2正式送校核(应受理) HTTP 200
+[PASS] RC-002 包号
+[PASS] 正式送审可继续(accepted)
+[PASS] RC-002实际采用陶片=1
+[PASS] 报告已进入待校核
+[PASS] 报告关联P2/班次/RC2/采用件数1
+[PASS] 回执可回查且冻结陶片1
+[PASS] 旧回执仍显示当时采用陶片2
+[PASS] 照原件数2+班次查回已校核旧包P1
+[PASS] 班次下共2个包P1/R1与P2/R2
+[PASS] 空班state=empty且无工作记录
+[PASS] 空班与下载未完成可区分
+
+==== 场景断言 63/63 通过 ====
+{
+  "D1_batch": "DL-20260604-TREN0007-NIGHT-S1-R1-001",
+  "P1_old_round_package": "VP-20260604-TREN0007-NIGHT-R1-001",
+  "RC1_hold_receipt": "RC-20260604-TREN0007-NIGHT-001",
+  "P2_final_package": "VP-20260604-TREN0007-NIGHT-R2-001",
+  "RC2_accepted_receipt": "RC-20260604-TREN0007-NIGHT-002",
+  "S2_failed_batch": "DL-20260604-TREN0007-NIGHT-S2-R2-001",
+  "S2_success_batch": "DL-20260604-TREN0007-NIGHT-S2-R2-002",
+  "S1_R2_batch": "DL-20260604-TREN0007-NIGHT-S1-R2-001",
+  "adopted_count_final": {
+    "陶片": 1
+  },
+  "old_package_original_count": {
+    "陶片": 2
+  }
+}

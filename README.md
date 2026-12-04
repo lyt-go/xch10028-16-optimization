@@ -69,6 +69,22 @@ npm run dev
 | 合作团队 | `cooperation_team` | 团队档案 | 团队名称、所属机构、参与人员 |
 | 公众传播 | `public_outreach` | 传播资料 | 资料名称、传播主题、目标受众 |
 
+## 校核日志包（日志导出一致性）
+
+针对「发掘日志随补正变化、送校核时核不准先前下载的是哪一班」的问题，新增独立子系统
+`app/services/review_package.py` + `app/routers/review.py`（接口前缀 `/api/review`），
+前端在左侧导航「校核日志包」（`/review-packages`，`ReviewPackageView.vue`）提供完整工作台。
+
+- 班次按 `探方+日期+班次` 限定，清单严格过滤探方，邻探方同晚记录只作排除审计；
+- 补正生成日志轮次，每次分段下载冻结记录/件数/更正说明并计算 sha256；
+- 校核包只允许合并同一轮快照，跨轮混包返回 409；包号、回执号长期可回查；
+- 田野报告「送校核」接口关联校核包与下载班次并生成回执，回执冻结实际采用件数与待补轮次；
+- 传输失败登记 failed 批次且件数为未知（null），不会显示成零；空班 `empty` 与下载未完成/失败状态区分；
+- 旧包可按班次 + 原件数查回，同一包号支持跨天哈希复核。
+
+详见 `backend/REVIEW_PACKAGE.md`（含全部接口与场景复现脚本
+`backend/scripts/setup_scenario.py`、`run_scenario.py`、`next_day_recheck.py`）。
+
 ## 约定
 
 - 全部模块共享`frontend/src/views/WorkbenchView.vue|tsx`和一套资源路由。

@@ -1,0 +1,469 @@
+{
+  "base": "http://127.0.0.1:8000",
+  "scenario_ids": {
+    "pottery_journal_id": 19,
+    "neighbor_journal_id": 23,
+    "faildemo_journal_id": 24,
+    "report_id": 19,
+    "d1_batch_no": "DL-20260604-TREN0007-NIGHT-S1-R1-001",
+    "d1_hash": "77edf1179fc2271abac421c47ebf911590478169f374d0aef0fe94182055e463"
+  },
+  "key_numbers": {
+    "D1_batch": "DL-20260604-TREN0007-NIGHT-S1-R1-001",
+    "P1_old_round_package": "VP-20260604-TREN0007-NIGHT-R1-001",
+    "RC1_hold_receipt": "RC-20260604-TREN0007-NIGHT-001",
+    "P2_final_package": "VP-20260604-TREN0007-NIGHT-R2-001",
+    "RC2_accepted_receipt": "RC-20260604-TREN0007-NIGHT-002",
+    "S2_failed_batch": "DL-20260604-TREN0007-NIGHT-S2-R2-001",
+    "S2_success_batch": "DL-20260604-TREN0007-NIGHT-S2-R2-002",
+    "S1_R2_batch": "DL-20260604-TREN0007-NIGHT-S1-R2-001",
+    "adopted_count_final": {
+      "陶片": 1
+    },
+    "old_package_original_count": {
+      "陶片": 2
+    }
+  },
+  "checks_total": 63,
+  "checks_passed": 63,
+  "checks_failed": 0,
+  "checks": [
+    {
+      "name": "初始状态=下载未完成(缺S2)",
+      "pass": true,
+      "detail": "download_incomplete"
+    },
+    {
+      "name": "首段R1已下载且陶片=2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "后半段未下载且件数为null(非0)",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "邻探方同晚记录被排除(TREN-0006在列且不在roster)",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "02-记录员补正陶片2改1 HTTP 200",
+      "pass": true,
+      "detail": {
+        "got": 200,
+        "message": null
+      }
+    },
+    {
+      "name": "补正后轮次=R2",
+      "pass": true,
+      "detail": 2
+    },
+    {
+      "name": "补正后当前件数=1",
+      "pass": true,
+      "detail": {
+        "陶片": 1
+      }
+    },
+    {
+      "name": "daily_journal 记录已更新为1件文本",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "R1原件2件保留在修订历史",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "03-首段旧快照建包P1 HTTP 200",
+      "pass": true,
+      "detail": {
+        "got": 200,
+        "message": null
+      }
+    },
+    {
+      "name": "P1包号=VP-...-R1-001",
+      "pass": true,
+      "detail": "VP-20260604-TREN0007-NIGHT-R1-001"
+    },
+    {
+      "name": "P1冻结采用陶片=2(补正前原件)",
+      "pass": true,
+      "detail": {
+        "陶片": 2,
+        "红烧土面": 1
+      }
+    },
+    {
+      "name": "P1为部分包(缺S2)",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "P1仅含首段2条记录且全部TREN-0007",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "P1不含R2更正说明(轮次隔离)",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "04-校核P1通过(旧包归档) HTTP 200",
+      "pass": true,
+      "detail": {
+        "got": 200,
+        "message": "校核包 VP-20260604-TREN0007-NIGHT-R1-001 已记录结论：校核通过"
+      }
+    },
+    {
+      "name": "P1已校核",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "05-P1首次送校核(应hold) HTTP 200",
+      "pass": true,
+      "detail": {
+        "got": 200,
+        "message": "暂缓送审：需补齐轮次/段次后重新送校核"
+      }
+    },
+    {
+      "name": "RC-001 包号",
+      "pass": true,
+      "detail": "RC-20260604-TREN0007-NIGHT-001"
+    },
+    {
+      "name": "首段旧包送审不能继续(can_proceed=False)",
+      "pass": true,
+      "detail": {
+        "decision": "hold",
+        "blockers": [
+          {
+            "code": "SEGMENT_MISSING",
+            "segment": "S2",
+            "message": "校核包只含 S1，缺 S2（后半段）"
+          },
+          {
+            "code": "ROUND_STALE",
+            "package_round": 1,
+            "current_round": 2,
+            "correction_note": "复核更正：原记陶片2件中，1件为H711上部扰层混入的残片且与邻格重复计数，经拼对后实际为1件，据实更正为1件；本说明与第2轮日志绑定，供校核包回查。",
+            "message": "包内为第 1 轮日志，记录员已补正至第 2 轮：复核更正：原记陶片2件中，1件为H711上部扰层混入的残片且与邻格重复计数，经拼对后实际为1件，据实更正为1件；本说明与第2轮日志绑定，供校核包回查。"
+          }
+        ]
+      }
+    },
+    {
+      "name": "回执指出轮次过时ROUND_STALE",
+      "pass": true,
+      "detail": [
+        "ROUND_STALE",
+        "SEGMENT_MISSING"
+      ]
+    },
+    {
+      "name": "回执指出缺后半段SEGMENT_MISSING",
+      "pass": true,
+      "detail": [
+        "ROUND_STALE",
+        "SEGMENT_MISSING"
+      ]
+    },
+    {
+      "name": "回执冻结实际采用件数=陶片2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "回执给出补轮动作(按R2重取+补S2)",
+      "pass": true,
+      "detail": [
+        "按当前第 2 轮补下载 S2（后半段），再重建完整包",
+        "按第 2 轮重新下载包内各段（含已下载过的首段），用同一轮快照重建校核包后再送校核"
+      ]
+    },
+    {
+      "name": "被拦下时报告仍为编写中(未误推进)",
+      "pass": true,
+      "detail": "编写中"
+    },
+    {
+      "name": "报告档案已关联P1与班次/回执",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "06a-TREN-0012下载传输失败 HTTP 200",
+      "pass": true,
+      "detail": {
+        "got": 200,
+        "message": "分段 首段 下载失败已登记：传输中断：下载连接被重置，分段资料未送达"
+      }
+    },
+    {
+      "name": "失败批次已登记status=failed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "失败对照班state=transfer_failed",
+      "pass": true,
+      "detail": "transfer_failed"
+    },
+    {
+      "name": "失败段件数为null而非0",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "06c-对失败班强行建包应409 HTTP 409",
+      "pass": true,
+      "detail": {
+        "got": 409,
+        "message": "段次 首段 最近一次传输失败：传输中断：下载连接被重置，分段资料未送达；请重试下载，失败记录不得按零记录打包"
+      }
+    },
+    {
+      "name": "失败段建包被拒TRANSFER_FAILED",
+      "pass": true,
+      "detail": "TRANSFER_FAILED"
+    },
+    {
+      "name": "07a-本班S2首次下载传输失败 HTTP 200",
+      "pass": true,
+      "detail": {
+        "got": 200,
+        "message": "分段 后半段 下载失败已登记：传输中断：下载连接被重置，分段资料未送达"
+      }
+    },
+    {
+      "name": "S2失败尝试批次号-001",
+      "pass": true,
+      "detail": "DL-20260604-TREN0007-NIGHT-S2-R2-001"
+    },
+    {
+      "name": "本班瞬时state=transfer_failed且S2失败",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "08a-S2重试下载成功(R2) HTTP 200",
+      "pass": true,
+      "detail": {
+        "got": 200,
+        "message": "后半段（第2轮）下载完成并已冻结快照"
+      }
+    },
+    {
+      "name": "S2成功重试批次-002且含兽骨1",
+      "pass": true,
+      "detail": {
+        "兽骨": 1
+      }
+    },
+    {
+      "name": "08b-首段按R2重新下载(对齐同轮) HTTP 200",
+      "pass": true,
+      "detail": {
+        "got": 200,
+        "message": "首段（第2轮）下载完成并已冻结快照"
+      }
+    },
+    {
+      "name": "S1 R2批次号且陶片已=1",
+      "pass": true,
+      "detail": {
+        "陶片": 1,
+        "红烧土面": 1
+      }
+    },
+    {
+      "name": "班次最终download_complete且轮次current",
+      "pass": true,
+      "detail": {
+        "state": "download_complete",
+        "round_state": "current"
+      }
+    },
+    {
+      "name": "最终live_counts陶片=1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "09-跨轮混包P1(R1)+S2(R2)应409 HTTP 409",
+      "pass": true,
+      "detail": {
+        "got": 409,
+        "message": "同一校核包必须对应同一轮日志：所选下载段分属不同补正轮次，请按同一轮重新下载后建包（跨轮内容请分别建包并保留旧包）"
+      }
+    },
+    {
+      "name": "跨轮合并被ROUND_MISMATCH拒绝",
+      "pass": true,
+      "detail": "ROUND_MISMATCH"
+    },
+    {
+      "name": "10-同轮完整包P2 HTTP 200",
+      "pass": true,
+      "detail": {
+        "got": 200,
+        "message": null
+      }
+    },
+    {
+      "name": "P2包号=VP-...-R2-001",
+      "pass": true,
+      "detail": "VP-20260604-TREN0007-NIGHT-R2-001"
+    },
+    {
+      "name": "P2完整complete",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "P2采用陶片=1(补正后实际件数)",
+      "pass": true,
+      "detail": {
+        "陶片": 1,
+        "红烧土面": 1,
+        "兽骨": 1
+      }
+    },
+    {
+      "name": "P2含全部4条本班记录且无邻探方",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "P2所有快照同为R2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "P2冻结R2更正说明(陶片2改1)",
+      "pass": true,
+      "detail": [
+        {
+          "round": 2,
+          "at": "2026-06-04T21:05:00",
+          "recorder_id": "REC-NIGHT-04",
+          "recorder": "记录员",
+          "note": "复核更正：原记陶片2件中，1件为H711上部扰层混入的残片且与邻格重复计数，经拼对后实际为1件，据实更正为1件；本说明与第2轮日志绑定，供校核包回查。",
+          "changes": [
+            {
+              "field": "findings",
+              "from": [
+                {
+                  "name": "陶片",
+                  "count": 2,
+                  "unit": "件"
+                }
+              ],
+              "to": [
+                {
+                  "name": "陶片",
+                  "count": 1,
+                  "unit": "件"
+                }
+              ]
+            },
+            {
+              "field": "重要发现",
+              "from": "出土陶片2件",
+              "to": "出土陶片1件"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "P2哈希存在且为64位sha256",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "11-P2正式送校核(应受理) HTTP 200",
+      "pass": true,
+      "detail": {
+        "got": 200,
+        "message": "受理，可继续田野报告校核"
+      }
+    },
+    {
+      "name": "RC-002 包号",
+      "pass": true,
+      "detail": "RC-20260604-TREN0007-NIGHT-002"
+    },
+    {
+      "name": "正式送审可继续(accepted)",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "RC-002实际采用陶片=1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "报告已进入待校核",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "报告关联P2/班次/RC2/采用件数1",
+      "pass": true,
+      "detail": {
+        "校核包号": "VP-20260604-TREN0007-NIGHT-R2-001",
+        "校核回执号": "RC-20260604-TREN0007-NIGHT-002",
+        "采用轮次": 2,
+        "采用件数": {
+          "陶片": 1,
+          "红烧土面": 1,
+          "兽骨": 1
+        },
+        "送审结论": "受理，可继续田野报告校核"
+      }
+    },
+    {
+      "name": "回执可回查且冻结陶片1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "旧回执仍显示当时采用陶片2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "照原件数2+班次查回已校核旧包P1",
+      "pass": true,
+      "detail": [
+        "VP-20260604-TREN0007-NIGHT-R1-001"
+      ]
+    },
+    {
+      "name": "班次下共2个包P1/R1与P2/R2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "空班state=empty且无工作记录",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "空班与下载未完成可区分",
+      "pass": true,
+      "detail": null
+    }
+  ]
+}

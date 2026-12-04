@@ -1,0 +1,351 @@
+{
+  "scenario_next_day": "2026-06-05T09:15:00",
+  "checks": [
+    {
+      "name": "P2 跨天 recheck 哈希一致",
+      "pass": true,
+      "detail": {
+        "hash_match": true,
+        "stored": "62a4d39bb26b"
+      }
+    },
+    {
+      "name": "P2 冻结采用件数仍为陶片1",
+      "pass": true,
+      "detail": {
+        "陶片": 1,
+        "红烧土面": 1,
+        "兽骨": 1
+      }
+    },
+    {
+      "name": "P2 仍为 complete/R2/校核状态保留",
+      "pass": true,
+      "detail": {
+        "completeness": "complete",
+        "review_status": "待校核"
+      }
+    },
+    {
+      "name": "P2 关联回执 RC2 仍在",
+      "pass": true,
+      "detail": [
+        {
+          "receipt_no": "RC-20260604-TREN0007-NIGHT-002",
+          "report_code": "FIEL-20260604",
+          "decision": "accepted",
+          "can_proceed": true,
+          "created_at": "2026-06-04T22:00:00"
+        }
+      ]
+    },
+    {
+      "name": "RC2 重开：实际采用陶片1、round2、报告 FIEL-20260604",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "RC1 旧回执仍冻结陶片2且为 hold",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "按原件数陶片2+班次查回旧包 P1（已校核）",
+      "pass": true,
+      "detail": [
+        "VP-20260604-TREN0007-NIGHT-R1-001"
+      ]
+    },
+    {
+      "name": "同班两包 P1(R1,2件) 与 P2(R2,1件) 均可查",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "报告 FIEL-20260604 仍关联 P2/RC2 且状态待校核",
+      "pass": true,
+      "detail": null
+    }
+  ],
+  "p2_recheck": {
+    "ok": true,
+    "package_no": "VP-20260604-TREN0007-NIGHT-R2-001",
+    "checked_at": "2026-06-05T09:15:00",
+    "checked_by": "校核员沈知",
+    "integrity_ok": true,
+    "hash_match": true,
+    "stored_hash": "62a4d39bb26b4f78390a20359b3267e7bcc8372fcbb93338d5ea5bebdf79d4ea",
+    "recomputed_hash": "62a4d39bb26b4f78390a20359b3267e7bcc8372fcbb93338d5ea5bebdf79d4ea",
+    "frozen": {
+      "shift_key": "TREN-0007|2026-06-04|night",
+      "round": 2,
+      "counts": {
+        "陶片": 1,
+        "红烧土面": 1,
+        "兽骨": 1
+      },
+      "unit_counts": [
+        {
+          "name": "陶片",
+          "count": 1,
+          "unit": "件"
+        },
+        {
+          "name": "红烧土面",
+          "count": 1,
+          "unit": "处"
+        },
+        {
+          "name": "兽骨",
+          "count": 1,
+          "unit": "块"
+        }
+      ],
+      "piece_total": 1,
+      "completeness": "complete",
+      "round_notes": [
+        {
+          "round": 2,
+          "at": "2026-06-04T21:05:00",
+          "recorder_id": "REC-NIGHT-04",
+          "recorder": "记录员",
+          "note": "复核更正：原记陶片2件中，1件为H711上部扰层混入的残片且与邻格重复计数，经拼对后实际为1件，据实更正为1件；本说明与第2轮日志绑定，供校核包回查。",
+          "changes": [
+            {
+              "field": "findings",
+              "from": [
+                {
+                  "name": "陶片",
+                  "count": 2,
+                  "unit": "件"
+                }
+              ],
+              "to": [
+                {
+                  "name": "陶片",
+                  "count": 1,
+                  "unit": "件"
+                }
+              ]
+            },
+            {
+              "field": "重要发现",
+              "from": "出土陶片2件",
+              "to": "出土陶片1件"
+            }
+          ]
+        }
+      ],
+      "review_status": "待校核",
+      "review_note": "",
+      "created_at": "2026-06-04T21:55:00"
+    },
+    "linked_receipts": [
+      {
+        "receipt_no": "RC-20260604-TREN0007-NIGHT-002",
+        "report_code": "FIEL-20260604",
+        "decision": "accepted",
+        "can_proceed": true,
+        "created_at": "2026-06-04T22:00:00"
+      }
+    ],
+    "message": "包内冻结记录与哈希一致，可按当时轮次复核报告"
+  },
+  "rc2_reopen": {
+    "receipt_no": "RC-20260604-TREN0007-NIGHT-002",
+    "decision": "accepted",
+    "can_proceed": true,
+    "adopted": {
+      "round": 2,
+      "counts": {
+        "陶片": 1,
+        "红烧土面": 1,
+        "兽骨": 1
+      },
+      "unit_counts": [
+        {
+          "name": "陶片",
+          "count": 1,
+          "unit": "件"
+        },
+        {
+          "name": "红烧土面",
+          "count": 1,
+          "unit": "处"
+        },
+        {
+          "name": "兽骨",
+          "count": 1,
+          "unit": "块"
+        }
+      ],
+      "piece_total": 1,
+      "records": 4,
+      "round_notes": [
+        {
+          "round": 2,
+          "at": "2026-06-04T21:05:00",
+          "recorder_id": "REC-NIGHT-04",
+          "recorder": "记录员",
+          "note": "复核更正：原记陶片2件中，1件为H711上部扰层混入的残片且与邻格重复计数，经拼对后实际为1件，据实更正为1件；本说明与第2轮日志绑定，供校核包回查。",
+          "changes": [
+            {
+              "field": "findings",
+              "from": [
+                {
+                  "name": "陶片",
+                  "count": 2,
+                  "unit": "件"
+                }
+              ],
+              "to": [
+                {
+                  "name": "陶片",
+                  "count": 1,
+                  "unit": "件"
+                }
+              ]
+            },
+            {
+              "field": "重要发现",
+              "from": "出土陶片2件",
+              "to": "出土陶片1件"
+            }
+          ]
+        }
+      ]
+    },
+    "package": {
+      "package_no": "VP-20260604-TREN0007-NIGHT-R2-001",
+      "log_round": 2,
+      "completeness": "complete",
+      "segments": [
+        "S1",
+        "S2"
+      ],
+      "batch_nos": [
+        "DL-20260604-TREN0007-NIGHT-S1-R2-001",
+        "DL-20260604-TREN0007-NIGHT-S2-R2-002"
+      ],
+      "manifest_hash": "62a4d39bb26b4f78390a20359b3267e7bcc8372fcbb93338d5ea5bebdf79d4ea",
+      "review_status": "待校核"
+    },
+    "report": {
+      "report_id": 19,
+      "report_code": "FIEL-20260604",
+      "site_code": "SITE-0007",
+      "chapter": "TREN-0007 六月四日夜班发掘日志（校核包联动）",
+      "writer": "FIEL-0702",
+      "status_before": "编写中"
+    }
+  },
+  "rc1_reopen": {
+    "receipt_no": "RC-20260604-TREN0007-NIGHT-001",
+    "decision": "hold",
+    "can_proceed": false,
+    "adopted_counts": {
+      "陶片": 2,
+      "红烧土面": 1
+    },
+    "blocker_codes": [
+      "SEGMENT_MISSING",
+      "ROUND_STALE"
+    ]
+  },
+  "old_packages_count_2": [
+    {
+      "package_no": "VP-20260604-TREN0007-NIGHT-R1-001",
+      "shift_key": "TREN-0007|2026-06-04|night",
+      "trench": "TREN-0007",
+      "date": "2026-06-04",
+      "shift_code": "night",
+      "shift_name": "夜班",
+      "log_round": 1,
+      "segments": [
+        "S1"
+      ],
+      "batch_nos": [
+        "DL-20260604-TREN0007-NIGHT-S1-R1-001"
+      ],
+      "counts": {
+        "陶片": 2,
+        "红烧土面": 1
+      },
+      "unit_counts": [
+        {
+          "name": "陶片",
+          "count": 2,
+          "unit": "件"
+        },
+        {
+          "name": "红烧土面",
+          "count": 1,
+          "unit": "处"
+        }
+      ],
+      "piece_total": 2,
+      "manifest_hash": "91228efecd5b44b101922211cc4737dcf0658f01e57bcab969f88e06f11460d0",
+      "completeness": "partial",
+      "missing_segments": [
+        "S2"
+      ],
+      "round_notes": [
+        {
+          "round": 1,
+          "at": "2026-06-04T20:00:00",
+          "recorder_id": "FIEL-0702",
+          "recorder": "编写员 FIEL-0702",
+          "note": "夜班导出建立，班内分首段、后半段下载",
+          "changes": []
+        }
+      ],
+      "created_by": "FIEL-0702",
+      "created_by_name": "编写员 FIEL-0702",
+      "created_at": "2026-06-04T21:12:00",
+      "review_status": "校核通过",
+      "reviewed_by": "REV-SHEN",
+      "reviewed_by_name": "校核员沈知",
+      "reviewed_at": "2026-06-04T21:18:00",
+      "review_note": "首段R1下载快照与原记录核对一致：陶片2件、红烧土面1处，哈希无误；该包为补正前班次首段原件，予以校核归档；后半段及补正后轮次另行处理。"
+    }
+  ],
+  "shift_packages": [
+    {
+      "package_no": "VP-20260604-TREN0007-NIGHT-R1-001",
+      "round": 1,
+      "counts": {
+        "陶片": 2,
+        "红烧土面": 1
+      },
+      "completeness": "partial",
+      "review_status": "校核通过"
+    },
+    {
+      "package_no": "VP-20260604-TREN0007-NIGHT-R2-001",
+      "round": 2,
+      "counts": {
+        "陶片": 1,
+        "红烧土面": 1,
+        "兽骨": 1
+      },
+      "completeness": "complete",
+      "review_status": "待校核"
+    }
+  ],
+  "report": {
+    "报告编号": "FIEL-20260604",
+    "status": "待校核",
+    "校核包号": "VP-20260604-TREN0007-NIGHT-R2-001",
+    "下载班次": "TREN-0007|2026-06-04|night",
+    "校核回执号": "RC-20260604-TREN0007-NIGHT-002",
+    "采用轮次": 2,
+    "采用件数": {
+      "陶片": 1,
+      "红烧土面": 1,
+      "兽骨": 1
+    },
+    "送审结论": "受理，可继续田野报告校核"
+  },
+  "checks_passed": 9,
+  "checks_total": 9
+}
